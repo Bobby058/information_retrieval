@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+program2_dense/index/
+data/*.sqlite
+data/*.db

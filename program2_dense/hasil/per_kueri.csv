@@ -1,0 +1,1001 @@
+qid,query,metode,overlap,sukses@1,sukses@10,mrr,ndcg@10,recall@10,rank,skenario
+0,evaluasi berkelanjutan metode sistem,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,A
+1,urbanisasi tokyo ekonomi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+2,peran religiusitas intensi produk halal theory action religious indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+3,change duration environmental health empirical indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+4,pemanfaatan besi reagen fenton methylene blue,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+5,karakteristik pasar tradisional pariaman,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+6,pola pemberitaan asean media online com,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+7,frekuensi preparasi sterilisasi ni ti use,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+8,spasial cakupan persalinan provinsi barat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+9,notification product aplikasi amanah,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+10,sosiodemografis motorik rsup nasional dr jakarta,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+11,bangun sistem electromyography aktivitas otot parkinson,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+12,pemanfaatan android basis aplikasi pemantauan konsumsi berkendara obd port kendaraan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+13,biaya tahap dinding beton ringan konstruksi perimeter proyek,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+14,augmented automasi bangunan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+15,hubungan kepatuhan minum penderita kota,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+16,komparatif unsur surealisme bongbyeolgi sang,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+17,perancangan power bisnis central scbd ekonomi kadar,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+18,teks taufiq al hakim,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,A
+19,tempat kebakaran kota jakarta timur,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+20,telehealth pengetahuan gizi mmakro gizi telkom bekasi tahun,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+21,kebijakan alokasi cukai kabupaten jawa,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+22,aplikasi penjadwalan berbasis web service perusahaan algorithm,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+23,spasial penduduk kepadatan tingkat kelurahan,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+24,sistem pengenalan isyarat tangan pasien short memory,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+25,pengaruh berdoa vihara,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+26,kategori buah siswa sekolah dasar jenis,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+27,pola distribusi kemacetan timur,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+28,analisis mekanisme larangan perdagangan spesies fauna dilindungi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+29,pengaruh harga refund konsumen menguji dual indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+30,kegiatan perkotaan farming kampung kelurahan pajajaran cicendo kota,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+31,sintesis karakterisasi beta beta fdu konversi valerolactone,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+32,oksida sabut cocos aditif baterai nmc,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+33,perilaku milenial covid potensinya depan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+34,analisis gisou fuufu,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+35,analisis pihak dirugikan perjanjian bisnis lisan putusan nomor,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+36,faktor faktor mempengaruhi kesediaan,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+37,ibu control usia bulan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+38,usia populasi indonesia third molar index modifikasi,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+39,deteksi kanker kolorektal transfer,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+40,hubungan asupan harian persentase tubuh dihitung thickness usia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+41,bangun aplikasi sistem beamforming frekuensi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+42,penambahan hibrida pati kompatibilitas sifat berpenguat serat tandan kelapa tkks,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+43,kajian perubahan garis pantai pesisir banten,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+44,smart media masyarakat ahli mewujudkan pelestarian cagar,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+45,mengenal nasabah customer due cdd mencegah tindak pencucian,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+46,analisis global value tingkat tenaga kerja kasus,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+47,nilai kerja analisis perusahaan periode,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,A
+48,sistem kontrol berkapasitas kw kerja air,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,A
+49,distribusi sebaran paru spasial mempengaruhinya,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+50,bandara soekarno hatta masuk place,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+51,analisis antioksidan ekstrak daun jati senna,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+52,sintesis derivat isonikotinoil hidrazon,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+53,hubungan persebaran karakteristik pengunjungnya adnawijaya,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+54,starting induksi star stasiun dukuh,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+55,analisis spirituality workplace behavior negara,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+56,baru freeware jaringan informasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+57,fenomena bubbling fluidized bubbling fluidized,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+58,flux berbasis sodium klorida potasium sodium fluorida,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+59,optimasi temper proses anil sifat mekanis baja potensi,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+60,kinerja bank syariah tenggara selatan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+61,co2 terlarut perilaku aisi geotermal,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+62,hak tuchtrecht terkait hukuman fisik kasus indonesia putusan sus pn no pid sus,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+63,uji efisiensi vitro polipaduan poli penyalut,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+64,pengaruh geometri pahat one stage shoulder micro sambungan aa1100,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+65,analisis peningkatan keamanan perangkat internet shifting,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+66,optimasi ekstraksi uji aktivitas tirosinase ekstrak etanol,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+67,potensi sampah sungai depok,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+68,negosiasi ruang konfeksi tambora,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+69,hubungan persepsi sehat perilaku obat indonesia,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+70,analisis intern fiskal kementrian,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+71,pengembalian aset asset recovery pidana kasus tindak putusan mahkamah pid sus,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+72,analisis tidur stage kidney peritoneal sakit cipto mangunkusumo,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+73,penyalahgunaan kasus indonesia abc pt pt,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+74,pemetaan sunda wilayah badui luar dialektologi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+75,quality finansial finansial pendekatan balanced scorecard kecil jakarta,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+76,corporate social responsibility pertambangan efek tahun,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+77,brilliant amoksisilin air adsorben pac,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+78,pemberian malus antioksidan alami spermatozoa ikan kancra jam pascakriopreservasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+79,dasar hakim membatalkan usaha,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+80,stres perubahan indeks tubuh pertama kedokteran universitas,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+81,stasiun stasiun terpadu antarmoda,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+82,karakteristik sel pulpa sulung pasien celah palatum cux1,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+83,gamification customer engagement traveloka,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+84,penapisan indonesia pangkalan kandidat inhibitor polymerase kanker kolorektal,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+85,foreign direct investment pemerintah provinsi indeks indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+86,perlindungan pemegang unit likuidasi dana jasa keuangan pt minna,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+87,tuntutan kerja kelelahan indonesia,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+88,character fenomena loli,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+89,keberlanjutan shopping kalangan thrift kalangan generasi pulau,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+90,berkunjung generasi rupa jakarta mediasi pengalaman motivasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+91,matematika fumigasi faktor,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+92,coconut natural eutectic solvent nades ekstrak kulit manggis xanthan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+93,thermal value perkuliahan tangerang selatan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+94,analisis masalah remdesivir pasien covid rumah,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+95,pengembangan gathering website channel,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+96,hubungan dukungan sosial,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+97,perbandingan tulang lingual pasien universitas indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+98,pengaruh lingkungan titik masa pandemi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+99,analisis opinion leadership blogger instagram online,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+100,konsumsi hewani gigi molar permanen kajian usia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+101,tinjauan insurable terkait asuransi musik,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+102,quality aplikasi pandemi covid dki,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+103,anak peredaran penggunaan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,A
+104,human pemenuhan terlantar deskriptif yayasan peduli anak barat tenggara barat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+105,telaah pengetahuan sikap depok berencana era,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+106,metode jauh daerah kabupaten sukabumi jawa barat,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+107,work life balance karyawan generasi pandemi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+108,pengaruh social orientation transprejudice,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+109,analisis perusahaan cost perusahaan bursa efek,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+110,investigasi initial electric contact resistance spot numerikal eksperimen,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+111,analisis praktik kebersihan hand hygiene pengelolaan pelajar pandemi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+112,work peneliti profesional home lembaga fakultas ekonomi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+113,gambaran implementasi penggunaan kontrasepsi pandemi surakarta,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+114,mahasiswa tahap fakultas kedokteran indonesia,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,A
+115,nyeri dismenorea self care kota,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+116,model varying,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+117,yuridis penyelesaian karyawan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+118,pengaruh impregnasi kevlar jumlah ketahanan laminat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+119,street tempat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+120,efisiensi perairan selat numerik,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+121,morfologi 316l hidroksiapatit tersubstitusi ion fluor metode,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+122,entertainment album merchandise attitude pop,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+123,pengaruh penambahan polyethylene termal fluida terdispersi berbasis kelapa,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+124,jarak penyinaran material resin komposit,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+125,program restrukturisasi dipindahkan ifg life berindikasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+126,rage against developing countries case indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+127,pembuangan larutan bijih karbonat konsentrasi konsentrasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+128,extension chamber floating oscillating numerik energi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+129,pengaruh naoh sabun antibakteri virgin mikroalga spirulina platensis,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+130,stetoskop digital stemoscope tuberkulosis,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+131,audit raqp peran paradigma stres empiris auditor,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+132,real bahasa indonesia metode short memory streamlit,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+133,fungsi pajak pmk perubahan perubahan kembali nilai penjualan barang mewah perolehan kegiatan hulu minyak gas bumi pengaturan gross hulu bumi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+134,pemisahan minyak eutectic solvent berbasis tiga bond donor butandiol oktandiol,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+135,orang mulut pemberian visual evaluasi masa pandemi covid komunikasi informasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+136,pengaruh kesadaran hubungan niat pembelian,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+137,faktor berhubungan penyakit peserta jkn wilayah tahun,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+138,pertimbangan estetika arsitektur kalijodo,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+139,kepailitan dimohonkan koperasi badan hukum putusan pn smg,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+140,analisis faktor bahaya stres guru tahun,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+141,perilaku keruntuhan tanah particle sph,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+142,pengaruh institusi stok fdi gmm,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+143,kaon spin,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+144,sistem keamanan sepeda motor berbasis asimetrik,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+145,pengaruh beton ulang ultrasonik,Dense,1.0,0.0,1.0,0.14285714285714285,0.3333333333333333,1.0,7.0,A
+146,analysis bitcoin,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+147,faktor berhubungan hipertensi terdiagnosis analisis,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+148,pemberian asi eksklusif usia bulan anak bulan tahun,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+149,ekstrak mahkota phaleria nanopartikel nekrosis hati mencit sulfat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+150,pengaruh plastik multilayer berbasis lignin metode melt campuran polymer modified,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+151,efek kardioproteksi etanol air pegagan kadar pasca dosis tinggi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+152,pengaruh ion ca2 struktur kromosom limfosit,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+153,uji kesesuaian radiografi umum indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+154,tolok alasan kawin,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+155,prinsip damai rrt perjanjian ri,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+156,partai front fln جبهة التحرير الجزائر سنة,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+157,proses besar penawaran proyek konstruksi indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+158,faktor berhubungan ketahanan pangan rumah tangga kebiasaan sman terpilih,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+159,analisis pendekatan ante penentuan pembanding internal kelaziman kasus tahun,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+160,analisis aliran pipa horizontal simulasi komputasi,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+161,kerja pengembangan tempur ifx indonesia korea,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+162,rimpang curcuma xanthorrhiza deep solvent berbasis klorida ultrasound assisted,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+163,kerentanan dangkal cijurey kabupaten provinsi jawa,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+164,armada simulasi event diskrit kasus pelabuhan priok regional,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+165,analisis efcm pendeteksian topik,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+166,penggunaan electron transport surya,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+167,evaluasi agen pori hidrogel kitosan vinil ipn mengapung,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+168,perbandingan hukum perubahan raya,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+169,label bunga simplex ikan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+170,operasi operasi hipotermia pasien geriatri,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+171,cpu cooler cooling combined,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+172,rancang bangun objek yolov5 flutter,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+173,puasa anti pgc kelinci zealand white,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+174,pembentukan simbolik atlet disabilitas phoenix,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+175,perlindungan bawah pemeriksaan korban kekerasan kasus no sus,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+176,karakterisasi analisis nuclear lapangan hidrokarbon,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+177,analisis kemacetan jalan membandingkan waktu tomtom,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+178,jumlah weld tabung berpenampang bulat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+179,simpul dinamis tn,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+180,comi titik penentu pengadilan asing insolvency proceedings,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+181,variasi lumpur padat organik,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+182,attachment electronic intrusion dewasa hubungan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+183,interplay sovereign indicators capital,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+184,variasi air vertical plunging water ketinggian jet permukaan,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+185,perjanjian tertutup tying agreement pembayaran pembelian tix,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+186,faktor kejadian balita puskesmas cibodasari kota tangerang,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+187,analisis synechococcus konsentrasi rectangular airlift photobioreactor,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+188,faktor penggunaan layanan video konsep,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,A
+189,virtual invertebrata indonesia target reseptor protease cov 3clpro,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+190,pengembangan software product pendekatan chain management,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+191,hubungan relatedness kebutuhan dasar missing baru,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+192,implementasi kebijakan pajak penjualan mewah indonesia pandemi covid,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+193,analisis deteksi multiplex gen deteksi esat6,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+194,kehidupan kerja pelaksana gangguan akibat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+195,formasi kabupaten lebak provinsi banten,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,A
+196,bisnis pasar saham risiko makroekonomi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+197,implementasi iso service delivery informasi teknologi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+198,program dampak sosial dampak indonesia agen,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+199,analisis putusan beda agama islam nomor pdt,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,A
+0,terus arus waktu startup penduduk,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+1,proses faktor besaran tokyo fertilitas,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+2,primer care kuesioner memengaruhi tahun,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+3,diubah menyebabkan sekolah menunjukan return,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+4,produksi penilitian mm terbawa masuk,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+5,berada pola kambar utang membuka,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+6,dipersiapkan aec mediaharus onlinedalam aseaneconomic,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+7,frekuensi saluran bahan kali perbedaan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+8,rendah target kementerian indonesia sekunder,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+9,pengaturan software baik diinginkan framework,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+10,diikuti parkinsonisme mengganggu belakang scale,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+11,pasien server gelombang dirancang diproses,Dense,1.0,0.0,1.0,0.14285714285714285,0.3333333333333333,1.0,7.0,B
+12,dinilai bakar balik efisien telepon,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+13,murah plesteran harga bata keliling,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+14,waktu survey interaktif milliseconds immersive,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+15,mengedukasi dukungan penderita angka tingkat,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+16,kedua perbedaannya aspek penampilan kemiripan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+17,panel penggunaan angin kestabilan energi,Dense,1.0,0.0,1.0,0.14285714285714285,0.3333333333333333,1.0,7.0,B
+18,keadaan membahas hubungan tokoh rakyat,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+19,pos kemudian baru tempat bangunan,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+20,pengaruh bentuk data memberikan telekomunikasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+21,kemudian peraturan paru penerima rumah,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+22,web tetap mengimplementasikan permasalahan tahap,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+23,tahun pola menguji geoda peran,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+24,mengirim mendeteksi sign dilatih otomatis,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+25,mengenali sosok ruang dibutuhkan umat,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+26,konsep siswa sesuatu kecenderungan data,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+27,google sebesar jakarta kemacetan udara,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+28,diterapkan masa pembatasan memastikan regulated,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+29,menaikkan dianggap biaya persepsi adil,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+30,sendiri dibutuhkan farming mengatur pengetahuan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+31,saxs menurun penurunan mn dikarakterisasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+32,diikuti terbentuk 31x10 dibawah diolah,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+33,kerja berpotensi krisis kesadaran kedua,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+34,sedgewick gay wacana massa kalah,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+35,terjadi undang kegiatan perikatan kualitatif,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+36,masalah metode masyarakat penggunaan keamanan,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+37,balla terbuka rentang maturity paling,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+38,terbaik medis jinak model densenet121,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+39,fisik perbaikan ik95 nilai abstraklatar,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+40,butler s14 db bervariasi nilainya,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+41,pati kekuatan alam hibrida potensi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+42,google menghadap data garis arcgis,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+43,menerapkan tantangan teknologi tik pelestarian,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+44,pelaksanaan indonesia diligence semakin reputasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+45,data tinggi aspek forward dunia,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+46,pengujian refinitiv pendek cenderung memberikan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+47,disesuaikan fluida massa halogen out,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+48,potensi variabel utara membutuhkan menganalisis,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+49,ingin mempelajari memberikan jawa berkembang,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+50,pembuatan industri proses glucopyranoside ekstrak,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+51,memberikan amino aromatik mass turut,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+52,pajajaran didominasi analysis linear perhatian,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+53,start simulasi didapatkan induksi fla,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+54,pengaruh deviant kerja perilaku memediasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+55,antonio seperti menyoal politik khususnya,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+56,material dimensi 2d kecepatan energi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+57,cleaning salah kelarutan efektif massa,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+58,treatment keberadaan penurunan didiamkan mikro,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+59,asia positif pusat keuangan malaysia,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+60,lapangan dimaksud umumnya elektrolit seragam,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+61,majelis primer indonesia pro tegas,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+62,molekul poli optimum otot span,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+63,diamati temperature axial jaehyung makro,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+64,sebesar dunia serangan satunya sekitar,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+65,optimasi bersifat melanin sinar refluks,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+66,data alih linear masyarakat sampah,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+67,kegiatan kekhasan dalamnya industri memenuhi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+68,meningkat diperoleh mahasiswa proporsi sehat,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+69,risiko memberikan kebijakan fiskal badan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+70,perampasan berkaitan didapat tindak unifikasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+71,antiansietas kriteria menjalani peritoneal konsumsi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+72,hukumnya lengkap putusan mula dimiliki,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+73,wawancara sumber diolah berkas pembuatan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+74,diperlihatkan positif industri berpengaruh spss,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+75,kinerja tahun menganalisis social profitabilitas,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+76,membutuhkan tio2 aktif bio berbahan,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+77,ketersediaan budidaya mengukur kancra kualitas,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+78,indonesia berjalan salah keberadaan tetap,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+79,pengaruh badannya umum kenaikan diminta,Dense,1.0,0.0,1.0,0.1,0.2890648263178879,1.0,10.0,B
+80,observasi pemerintah pengumpulan baik dikhawatirkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+81,latar tulang penurunan cut perawatan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+82,analisis digital ditantang bentuk menentukan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+83,data berpotensi yuehchukene afinititas makromolekul,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+84,sdg pengaruh daerah maupun investasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+85,mengalami dalamnya akhirnya peraturan sektor,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+86,kabin emosional oldenburg pelatihan temuan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+87,cosplay variasi maya makna bahkan,Dense,1.0,0.0,1.0,0.16666666666666666,0.3562071871080222,1.0,6.0,B
+88,generasi menjual industry wawancara fashion,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+89,seorang berdomisili memuat kepedulian generasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+90,sistem ditularkan terinfeksi parasit aturan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+91,karakteristik topikal stability senyawa masuk,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+92,menurut panas memvariasikan overall paling,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+93,retrospektif pengobatan disimpulkan kejadian pedoman,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+94,siakng masalah sayangnya menyatakan fasilkom,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+95,menandakan loneliness peningkatan dianalisis pearson,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+96,perbedaan mencakup gigi kesimpulan informasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+97,dilihat pencegahan melihat tutup pengemudi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+98,propensity modeling follow consumer personal,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+99,kelenjar jaringan tubuh rongga kuesioner,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+100,dipungkiri menyimpulkan membuktikan hak dilihat,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+101,pendekatan service divaksin pustaka sertifikat,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+102,undang berat ketentuan diatur narkoba,Dense,1.0,0.0,1.0,0.16666666666666666,0.3562071871080222,1.0,6.0,B
+103,berada menyelenggarakan orang korban diantaranya,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+104,informasi hak program besar diperkenalkan,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+105,ffd alterasi lst metode satelit,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+106,penyebaran pengaruh memberikan covid menyebarkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+107,mungkin transprejudice dominance indonesia essentialism,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+108,indonesia keberadaan leverage secaara efek,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+109,otomotif dikembangkan dibandingkan simulasi 200ms,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+110,pandemi kuesioner observasi metode smpn,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+111,peneliti juli life pergeseran mendapatkan,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+112,kegiatan sempat kb mendalam tersedia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+113,universitas orang memuaskan kedokteran stres,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+114,aktivitas menstruasi nrs sebagian mengetahui,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+115,algoritma pengelompokan intercept mengetahui obervasi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+116,adapun hak bahan manajemen ataupun,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+117,metode ketahan maupun perforasi akibat,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+118,fisik konfigurasi ketiga belanja lagi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+119,bentuk turbin keadaan digantikan terbarukan,Dense,1.0,0.0,1.0,0.14285714285714285,0.3333333333333333,1.0,7.0,B
+120,memungkinkan bearing pirofosfat load lapisan,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+121,entertainment attitude need membeli et,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+122,karbon sebesar ditumbuk mikrostruktur konsentrasi,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+123,abstrakpenelitian mempengaruhi kgf uji universa,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+124,ingin ditemukan wawancara kasus penurunan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+125,model khususnya munculnya non waktu,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+126,pembuatan danpemanasan sehinggapada optimal cadang,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+127,terjadi perairan negara simulasi column,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+128,terbaik dilarang lemak konsentrasi amerika,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+129,intelligence stemoscope utama sedangkan mendiagnosis,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+130,berperan pengurangan seluruh menurunkan didasarkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+131,bisindo menggabungkan browser bahasa rancangan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+132,permen pembayaran mencukupi kontrak barang,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+133,berbasis hbd kandungan cara memisahkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+134,belakang berdampak informasi pemeliharaan data,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+135,jakarta peluang keterlibatan efektif 18th,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+136,menderita skripsi peserta melitus lama,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+137,dianggap modernis penggusuran akhirnya ugliness,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+138,menyuarakan penyertaan no dibubarkan ataupun,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+139,pekerjaan peran mengetahui peralatan sedangkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+140,perilaku limit menangani lereng memeriksa,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+141,metode diteliti akurat sebenarnya terbukti,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+142,luas disusun dikonstruksi komponen akurat,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+143,aman kriptografi matinya menambahkan tidaklah,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+144,pupr terjadi limbah homogenitasnya menyisakan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+145,risiko inspirasi memahami utama kesimpulan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+146,tingkat mengurangi usia mengetahui cross,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+147,signifikan diberikan anc menyusui logistik,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+148,acak toksisitas usus mengukur obat,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+149,baik belakang tga uji campuran,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+150,molekul signifikan diberikan tikus minim,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+151,kriteria perbedaan berperan padat lebar,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+152,uji dibandingkan mobile faktor menjamin,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+153,dibenarkan upaya meminimalisir perubahan membahas,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+154,didukung implementation negara keterkaitan qualitative,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+155,ration perkembangan masyarakat elites dokumen,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+156,personel menurut kesalahan jumlah sistem,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+157,orang minimum sumber sering ketahanan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+158,ditemukan pajak sisi ketidakpastian principle,Dense,1.0,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,B
+159,disebabkan t50 sebesar caf terbesar,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+160,alutsista tracing nasional lancar prestise,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+161,response menarik metode alternatif sebanyak,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+162,pola nitrat berada nol indeks,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+163,memperhatikan perdagangan kondisi unit signifikan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+164,model menentukan nilai berjumlah tsvd,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+165,paling tio2 fto sel layer,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+166,pengujian ftir pnvp trihidrat mikroskop,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+167,membuktikan permohonan mengkategorikan banding ketentuan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+168,amonia simulasi gas konsumen pendeteksian,Dense,1.0,0.0,1.0,0.125,0.31546487678572877,1.0,8.0,B
+169,square desain eksklusi didapatkan metode,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+170,sebagus thermal mengimbangi aman dibutuhkan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+171,salah erat user daya machine,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+172,dibanding peningkatan masing degeneratif qrt,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+173,landasan misrepresentasi disabilitas disebut paralimpiade,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+174,masalah fisik menjawab psikis penanggungan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+175,metode relaksasi batuan tipe relakasi,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+176,sudirman terjadi masalah lapangan mengetahui,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+177,kemampuan baik crashworthiness energy mengetahui,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+178,explains terkait nasional proses studies,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+179,halaman limbah paling abstrakpada feedstock,Dense,1.0,0.0,1.0,0.1111111111111111,0.3010299956639812,1.0,9.0,B
+180,melanggar cara berusia dikumpulkan sosial,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+181,condition endowment downgrades constantly attest,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+182,kandungan penting proses pompa cair,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+183,ditinjau pokoknya ikatan id kecilnya,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+184,temuan gambaran ditentukan cibodas prevalensi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+185,wilayah kondisi laboratorium jumlah panas,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+186,one conditions software perfomance various,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+187,didapat chymotrypsin makromolekul inhibitor penyakit,Dense,1.0,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,B
+188,management perangkat perbedaan sama prinsip,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+189,selanjutnya fear pemenuhan signifikan fomo,Dense,1.0,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,B
+190,terutama tahun terjalin insentif daya,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+191,lam tb baku alternatif mtb,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,B
+192,responden mengetahui rendah faktor kondisi,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+193,perlipatan mengetahui diharapkan objek pola,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+194,inflasi diharapkan resesi data regulator,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+195,sementara sekaligus user manusia hambatan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+196,komunitas mendeskripsikan aksi agen turun,Dense,1.0,0.0,1.0,0.1,0.2890648263178879,1.0,10.0,B
+197,mempertimbangkan positif mengadili akibat peraturan,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+198,data peristiwa air karakteristik ketinggian,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,B
+199,receptor dcr1 pcr jam rendah,Dense,1.0,0.0,0.0,0.0,0.0,0.0,,B
+0,Evaluasi model bisnis pada startup berkelanjutan dengan metode sistem dinamis,Dense,0.375,0.0,0.0,0.0,0.0,0.0,,C
+1,Urbanisasi Tokyo Pada Era Pertumbuhan Ekonomi Tinggi (1955-1973),Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+2,Analisis pengaruh peran religiusitas pada intensi memilih produk halal dengan theory of reasoned action dan religious commitment inventory pada kalangan pemuda Islam di Indonesia,Dense,0.4444444444444444,1.0,1.0,1.0,1.0,1.0,1.0,C
+3,The impact of change duration of education on environmental health behavior: empirical from a longer school year in Indonesia,Dense,0.16666666666666666,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,C
+4,Pemanfaatan limbah serbuk besi sebagai reagen fenton heterogen untuk oksidasi senyawa methylene blue dan parasetamol,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+5,Kearifan Lokal Pedagang dan Karakteristik Pasar Tradisional di Kota Pariaman dan Sekitarnya,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+6,Pola pemberitaan mengenai masyarakat ekonomi ASEAN pada media online: studi kasus tribunnews.com dan detik.com,Dense,0.8181818181818182,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+7,Evaluasi efek frekuensi preparasi dan sterilisasi terhadap perubahan morfologi file endodontik ni-ti hand-use,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,C
+8,Analisis Spasial Cakupan Persalinan di Fasilitas Kesehatan di Provinsi Papua Barat Tahun 2019,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+9,Implementasi Modul Notification Dengan Software Product Line Engineering Pada Aplikasi Amanah,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,C
+10,Hubungan Faktor Sosiodemografis Terhadap Gejala Motorik Pasien dengan Parkinsonisme di RSUP Nasional Dr. Cipto Mangunkusumo Jakarta,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+11,Rancang Bangun Sistem Monitoring Electromyography (EMG) Nirkabel sebagai Pendeteksi Aktivitas Otot pada Pasien Parkinson,Dense,0.5,1.0,1.0,1.0,1.0,1.0,1.0,C
+12,Pemanfaatan raspberry Pi dan android sebagai basis pengembangan aplikasi pemantauan konsumsi bahan bakar dan perilaku berkendara melalui OBD-II port pada kendaraan roda empat 1500 cc,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+13,Studi Perbandingan Biaya Tahap Konstruksi pada Penerapan Dinding Beton Pracetak dan Bata Ringan untuk Konstruksi Dinding Perimeter: Studi Kasus Proyek Gedung di Jakarta,Dense,0.4666666666666667,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,C
+14,Penerapan augmented reality pada sistem automasi bangunan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+15,Hubungan dukungan keluarga: instrumental dengan kepatuhan minum obat pada penderita TB di Kota Bogor,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+16,Studi komparatif unsur Surealisme dalam Cerpen Bongbyeolgi dan Cerpen Nalgae Karya Yi Sang,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+17,Perancangan Virtual Power Plant di Kawasan Bisnis Sudirman Central Business District (SCBD) dengan Mempertimbangkan Ekonomi dan Kadar CO2,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,C
+18,Izis dalam teks drama Taufiq Al-Hakim dan mitologi Mesir,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+19,PENENTUAN TEMPAT DAN LOKASI TERBAIK UNTUK POS PEMADAM KEBAKARAN BARU DI KOTA JAKARTA TIMUR,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+20,Pengaruh pendampingan izi berbasis telehealth terhadap pengetahuan dan asupan zat gizi Mmakro pada karyawan dengan status gizi lebih di wilayah Telkom Bekasi tahun 2019,Dense,0.5625,1.0,1.0,1.0,1.0,1.0,1.0,C
+21,"Evaluasi kebijakan pemanfaatan alokasi dana bagi hasil cukai hasil tembakau di Kabupaten Karawang, Jawa Barat",Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+22,Sistem Aplikasi Penjadwalan Hybrid Work Berbasis Web Sebagai Software as a Service pada Level Perusahaan Menggunakan Pendekatan Constrained Optimization Algorithm,Dense,0.7333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+23,Ketergantungan Spasial Kualitas Hidup Penduduk DKI Jakarta Berdasarkan Kepadatan Penduduk di Tingkat Kelurahan,Dense,0.9,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+24,Rancang Bangun Sistem Notifikasi Pesan Pengenalan Isyarat Tangan Pasien Menggunakan Long Short-Term Memory (LSTM) dan Mediapipe,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,C
+25,Pengaruh pencahayaan artifisial terhadap kegiatan berdoa di vihara,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+26,"Perwujudan konsep kategori buah, bunga, dan hewan pada siswa sekolah dasar kelas 5 berdasarkan jenis kelamin",Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+27,Pola Spasial Distribusi Karbon Monoksida Terhadap Kemacetan di Jakarta Timur,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+28,Analisis penerapan mekanisme larangan perdagangan dan pasar terkontrol sebagai strategi pengendalian perdagangan spesies flora dan fauna yang dilindungi,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,C
+29,Pengaruh kenaikan harga versus pengurangan refund terhadap persepsi keadilan konsumen: menguji teori dual entitlement di Indonesia,Dense,0.5714285714285714,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+30,"Modal sosial dalam kegiatan pertanian perkotaan (urban farming) di Kampung Berkebun Rw. 04, Kelurahan Pajajaran, Kecamatan Cicendo, kota Bandung",Dense,0.5,1.0,1.0,1.0,1.0,1.0,1.0,C
+31,Sintesis dan Karakterisasi Katalis Bimetalik NiFe/H-Beta-FDU-12 dan NiMn/H-Beta-FDU-12 Untuk Konversi Asam Levulinat Menjadi ?-Valerolactone,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+32,Sintesis Grafit Oksida Dari Sabut Kelapa (Cocos Nucifera L.) Dan Aplikasinya Sebagai Aditif Untuk Baterai Ion Litium NMC 811,Dense,0.6923076923076923,1.0,1.0,1.0,1.0,1.0,1.0,C
+33,Perilaku Kerelawanan Milenial dalam Penanganan Covid-19 dan Potensinya terhadap Perilaku Kerelawanan di Masa Depan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+34,Analisis wacana homoseksualitas dalam drama Gisou no fuufu (2015),Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,C
+35,Analisis Yuridis Mengenai Teori Keadilan Sebagai Perlindungan Bagi Pihak Yang Dirugikan Dalam Perjanjian Kerjasama Bisnis Secara Lisan (Studi Kasus Putusan Mahkamah Agung Nomor 1347 K/PDT/2013),Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+36,Faktor-faktor yang mempengaruhi kesediaan masyarakat dalam menggunakan aplikasi Jakarta Kini (JAKI),Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+37,Estimasi Usia 7-22 Tahun pada Populasi Perempuan Indonesia berdasarkan Metode Third Molar Maturity Index (I3M) Modifikasi Cameriere,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+38,Deteksi Kanker Kolorektal menggunakan Convolutional Neural Network dengan Pendekatan Transfer Learning,Dense,0.3333333333333333,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+39,Hubungan asupan serat pangan harian terhadap persentase lemak tubuh yang dihitung melalui metode skinfold thickness pada dewasa usia 19-50 tahun di Jakarta,Dense,0.6875,1.0,1.0,1.0,1.0,1.0,1.0,C
+40,"Rancang bangun rangkaian switching sp4t untuk aplikasi sistem beamforming pada frekuensi 2,35 GHZ",Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+41,Pengaruh penambahan coupling agent hibrida lateks-pati terhadap kompatibilitas dan sifat mekanik produk karet alam berpenguat serat tandan kosong kelapa sawit (TKKS),Dense,0.9,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+42,"Kajian spasial ekosistem mangrove terhadap perubahan garis pantai di Pesisir Barat Kabupaten Pandeglang, Banten",Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+43,Smart heritage: media bagi masyarakat dan tim ahli untuk mewujudkan pelestarian kawasan cagar budaya di era smart city,Dense,0.6923076923076923,1.0,1.0,1.0,1.0,1.0,1.0,C
+44,Penerapan Prinsip Mengenal Nasabah Atau Customer Due Diligence (CDD) Pada PT Bank DBS Indonesia Dalam Mencegah Tindak Pidana Pencucian Uang,Dense,0.9411764705882353,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+45,Analisis dampak partisipasi global value chain terhadap tingkat tenaga kerja dan tingkat gaji: kasus Indonesia untuk tahun 2011-2015,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,C
+46,Pengaruh Nilai ESG dengan Kebutuhan Modal Kerja: Analisis Perusahaan Listing Indonesia Periode 2015-2020,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,C
+47,Sistem Kontrol Pada Absorption Chiller Single Effect Berkapasitas 5 kW Dengan Fluida Kerja Amonia/Air,Dense,0.5833333333333334,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+48,Distribusi sebaran kasus tuberkulosis paru secara spasial dan variabel yang mempengaruhinya di Kabupaten Cilacap,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+49,Arsitektur dan Identitas : Kajian Bandara Soekarno-Hatta Sebagai Gerbang Masuk Negara Melalui Teori Place,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+50,"Analisis fitokimia, uji in vitro aktivitas antioksidan dan antidiabetes ekstrak daun jati cina (senna alexandrina)",Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,C
+51,Pemanfaatan Sinamaldehid untuk Sintesis Derivat Isonikotinoil Hidrazon dan Uji Aktivitas sebagai Antioksidan,Dense,0.6666666666666666,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,C
+52,Hubungan pola persebaran kafe dengan karakteristik pengunjungnya di Jalan Pajajaran dan Jalan Achmad Adnawijaya,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+53,Analisis Starting Motor Induksi dengan Metode Autotransformer dan Star-Delta pada stasiun MRT Dukuh Atas,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+54,Analisis pengaruh spirituality terhadap workplace deviant behavior pada aparatur sipil negara di Jabodetabek,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+55,Bentuk baru kapitalisme: freeware dalam jaringan sebagai perwujudan eksploitasi informasi,Dense,0.625,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+56,Analisa CFD pada Fenomena Bubbling Fluidized dalam Bubbling Fluidized Bed Gasifier Menggunakan Sekam Padi,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,C
+57,Studi pengaruh penambahan cleaning flux berbasis sodium klorida-potasium klorida-sodium fluorida terhadap karakteristik paduan aluminium,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+58,Studi optimasi waktu temper setelah proses anil-normalisasi terhadap kekerasan dan sifat mekanis baja HSLA untuk mengurangi potensi terjadinya delay crack pada material,Dense,0.5294117647058824,0.0,1.0,0.1111111111111111,0.3010299956639812,1.0,9.0,C
+59,Keberagaman Gender Dan Kinerja Keuangan pada Bank Syariah di Asia Tenggara dan Asia Selatan selama Periode 2016-2020,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+60,Pengaruh CO2 terlarut terhadap perilaku korosi baja AISI 4140 dalam fluida geotermal artifisial,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+61,Keberlakuan Hak Mendidik (Tuchtrecht) Terkait Hukuman Fisik Terhadap Anak dalam Kasus Kekerasan dalam Rumah Tangga di Indonesia (Studi Kasus Putusan No. 115/Pid.Sus/2021/PN Dpk dan Putusan No. 336/Pid.Sus/2020/PN Plk),Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,C
+62,Uji Efisiensi Enkapsulasi dan Disolusi Mikrokapsul Nifedipin secara In Vitro dengan Polipaduan Polikaprolakton dan Poli(etilena glikol) sebagai Penyalut,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,C
+63,Pengaruh Geometri Pahat Probeless dan One Stage Shoulder Terhadap Hasil Pengelasan Micro Friction Stir Spot Welding (m-FSSW) pada Sambungan Pelat Tipis AA1100,Dense,0.5,0.0,1.0,0.2,0.38685280723454163,1.0,5.0,C
+64,Analisis Peningkatan Efektivitas Keamanan Perangkat Internet of Things (IoT) melalui Metode Shifting Left Security,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+65,Optimasi metode ekstraksi secara konvensional dan uji penghambatan aktivitas tirosinase pada ekstrak etanol 70% batang litsea oppositifolia gibbs,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+66,"Pengaruh Hujan terhadap Potensi Timbulan Sampah di Sungai Ciliwung, Depok",Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,C
+67,Negosiasi ruang pada industri konfeksi berbasis hunian di Permukiman Tambora,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+68,Hubungan Persepsi Sehat dengan Perilaku Swamedikasi Obat Bebas di Masa Pandemi COVID-19 pada Mahasiswa Universitas Indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+69,Analisis pengendalian intern di Badan Kebijakan Fiskal Kementrian Keuangan,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+70,Pengembalian aset (asset recovery) dalam perkara tindak pidana korupsi (studi kasus perkara tindak pidana korupsi dalam putusan Mahkamah Agung No. 1318 K/PID.SUS/2018 dan No. 2486 K/PID.SUS/2017),Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+71,Analisis Pola Tidur Anak End-Stage Kidney Disease yang Menjalani Continuous Ambulatory Peritoneal Dialysis di Rumah Sakit Cipto Mangunkusumo,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,C
+72,"Penyalahgunaan Posisi Dominan Pada Kasus di Indonesia: PT. ABC, PT. Carrefour Indonesia, and PT. Forisa Nusapersada",Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+73,Pemetaan bahasa sunda masyarakat adat badui di wilayah badui dalam dan badui luar: kajian dialektologi,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,C
+74,Pengaruh Soft Total Quality Management terhadap Kinerja Finansial dan Non-Finansial dengan Pendekatan Balanced Scorecard: Studi pada Usaha Kecil dan Menengah di DKI Jakarta,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+75,Pengaruh corporate social responsibility terhadap kinerja keuangan pada perusahaan pertambangan yang terdaftar pada Bursa Efek Indonesia pada tahun 2010-2015,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+76,Penyisihan senyawa Brilliant Green dan Amoksisilin di Air dengan Adsorben PAC dan Modifikasi Lumpur Alum,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+77,Pengaruh pemberian sari buah Apel (Malus sylvestris-Mill) sebagai antioksidan alami terhadap kualitas spermatozoa Ikan Kancra (Tor soro) 24 Jam pascakriopreservasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+78,Amdal sebagai dasar hakim membatalkan Keputusan Tata Usaha Negara,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+79,Pengaruh tingkat stres terhadap perubahan indeks massa tubuh pada mahasiswa tahun pertama Fakultas Kedokteran Universitas Indonesia,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,C
+80,Kualitas pelayanan Stasiun Sudirman sebagai stasiun terpadu antarmoda transportasi,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,C
+81,Identifikasi Karakteristik Sel Stromal Pulpa Gigi Sulung dan Permanen pada Subjek Normal dan Pasien Celah Bibir dan Palatum Melalui Ekspresi Gen CUX1,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,C
+82,Pengaruh Gamification Terhadap Customer Brand Engagement Game Farm Traveloka,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+83,Penapisan Virtual Senyawa Bahan Alam Indonesia dari Pangkalan Data HerbalDB sebagai Kandidat Inhibitor Poly (ADP-Ribose) Polymerase-1 pada Kanker Kolorektal,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,C
+84,Pengaruh Foreign Direct Investment (FDI) dan Investasi Pemerintah Provinsi terhadap Indeks Pembangunan Manusia (IPM) Provinsi di Indonesia,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,C
+85,Perlindungan Pemegang Unit Penyertaan dalam Kasus Pembubaran dan Likuidasi Reksa Dana oleh Otoritas Jasa Keuangan (Studi Kasus PT Minna Padi Aset Manajemen),Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,C
+86,Hubungan Tuntutan Emosional Kerja dan Kelelahan Mental pada Awak Kabin Indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+87,Becoming with character: fenomena penggemar loli dan shota di Jabodetabek,Dense,0.5714285714285714,1.0,1.0,1.0,1.0,1.0,1.0,C
+88,Kajian keberlanjutan Thrift Shopping di kalangan generasi Z : studi kualitatif tren Thrift Shopping di kalangan generasi Z di Pulau Jawa,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,C
+89,Pengaruh Generativity terhadap Minat Berkunjung Generasi Z ke Museum Seni Rupa dan Keramik Jakarta dengan Mediasi Ekspektasi Pengalaman dan Motivasi,Dense,0.6428571428571429,1.0,1.0,1.0,1.0,1.0,1.0,C
+90,Model matematika penyebaran malaria dengan fumigasi dan faktor bias,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,C
+91,Kestabilan Nanoemulgel dari Virgin Coconut Oil (VCO) dan Natural Deep Eutectic Solvent (NADES) yang Mengandung Ekstrak Kulit Manggis dengan Penambahan Xanthan Gum,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,C
+92,Kalkulasi dan optimasi overall thermal tranfer value pada sebuah gedung perkuliahan di Tangerang Selatan,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,C
+93,Analisis Masalah Terkait Obat Remdesivir pada Pasien COVID-19 di Rumah Sakit Universitas Indonesia Tahun 2021,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+94,Pengembangan Fitur Data Gathering dan Data Retrieval pada Website ILUNI12 Channel,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,C
+95,Hubungan antara dukungan sosial secara daring dan kesepian pada mahasiswa,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+96,Perbandingan Hasil Prakiraan Penurunan Tulang Bukal atau Lingual secara Klinis dan Radiografis pada Pasien Periodontitis di RSKGM Universitas Indonesia,Dense,0.6153846153846154,1.0,1.0,1.0,1.0,1.0,1.0,C
+97,Pengaruh diferensiasi elemen lingkungan dan titik rujukan dalam proses wayfinding pada masa pandemi,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,C
+98,Analisis pengaruh key opinion leadership pada beauty blogger Instagram terhadap pembelian online produk kecantikan,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+99,Hubungan Tingkat Konsumsi Protein Hewani dengan Karies Gigi Molar Satu Permanen (Kajian pada anak usia 8 - 9 tahun di Jakarta Pusat),Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+100,Tinjauan hukum terhadap insurable interest terkait tindakan penutupan asuransi oleh promotor konser musik,Dense,0.7272727272727273,1.0,1.0,1.0,1.0,1.0,1.0,C
+101,Analisis e-service quality pada aplikasi PeduliLindungi selama masa pandemi COVID-19 di DKI Jakarta,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+102,Diversi atas anak yang terlibat dalam peredaran dan penggunaan narkotika,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+103,"Analisis Pelayanan Sosial oleh Human Service Organization sebagai Upaya Pemenuhan Hak Anak Terlantar (Studi Deskriptif pada Yayasan Peduli Anak, Lombok Barat, Nusa Tenggara Barat)",Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,C
+104,Telaah Pengetahuan dan Sikap Remaja Kota Depok Mengenai Keluarga Berencana (KB) di Era Pandemi Covid - 19,Dense,0.9166666666666666,0.0,0.0,0.0,0.0,0.0,,C
+105,"Studi Alterasi Hidrotermal dan Mineralisasi Dengan Menggunakan Metode Penelitian Lapangan dan Penginderaan Jauh Pada Daerah Cisolok, Kabupaten Sukabumi, Provinsi Jawa Barat",Dense,0.5714285714285714,1.0,1.0,1.0,1.0,1.0,1.0,C
+106,Pengaruh work from home terhadap job satisfaction melalui work life balance: studi pada karyawan generasi Z di Jabodetabek saat pandemi COVID-19,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+107,Pengaruh openness to experience dan social dominance orientation terhadap transprejudice di Indonesia,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,C
+108,Analisis perusahaan keluarga terhadap agency cost pada perusahaan non-keuangan di Bursa Efek Indonesia pada tahun 2014,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,C
+109,Investigasi Initial Value Electric Contact Resistance pada Simulasi Resistance Spot Welding (RSW) Pelat Tipis AA1100 Menggunakan Pendekatan Numerikal dan Eksperimen,Dense,0.6875,1.0,1.0,1.0,1.0,1.0,1.0,C
+110,Analisis Perbedaan Praktik Kebersihan Tangan (Hand Hygiene Behaviors) dan Pengelolaan Limbah Masker pada Pelajar di SMPN 3 Kota Depok Selama Pandemi COVID-19,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,C
+111,Quality of work life peneliti profesional selama work from home di Lembaga Demografi Fakultas Ekonomi dan Bisnis Universitas Indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+112,Gambaran Implementasi Program Keluarga Berencana dalam Penggunaan Alat Kontrasepsi pada Masa Pandemi di Kota Surakarta,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+113,Pengaruh stres terhadap performa akademik mahasiswa tahap akademik Fakultas Kedokteran Universitas Indonesia,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+114,Hubungan intensitas nyeri dismenorea dengan perilaku self-care pada remaja di Kota Depok,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+115,Model Regresi Varying Intercept,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+116,Analisis yuridis terhadap penyelesaian status karyawan pada perusahaan yang melakukan relokasi,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,C
+117,Pengaruh Impregnasi Nano Al2O3 Pada Kevlar Dan Jumlah Lapisannya Terhadap Ketahanan Balistik Komposit Laminat Hybrid,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+118,Shopping street sebagai tempat belanja,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+119,Analisis efisiensi pada turbin arus di perairan Selat Alas menggunakan simulasi numerik,Dense,0.6666666666666666,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+120,Karakteristik Fisik dan Morfologi Stainless Steel 316L Terlapis Hidroksiapatit Tersubstitusi Ion Seng dan Fluor dengan Metode Sol-Gel,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,C
+121,Entertainment Need dan Intention to Purchase Album dan Merchandise: Peran Mediasi Attitude terhadap K-Pop,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,C
+122,Pengaruh penambahan polyethylene glycol sebagai surfaktan terhadap konduktivitas termal fluida terdispersi partikel mikro berbasis karbon dari arang tempurung kelapa sawit,Dense,0.6470588235294118,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+123,Pengaruh Jarak Penyinaran terhadap Kekuatan Tarik Diametral Material Restorasi Resin Komposit Alkasit,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+124,Analisis Program Restrukturisasi PT Asuransi Jiwasraya Dipindahkan Pada IFG Life yang Berindikasi Melanggar Hukum,Dense,0.5833333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+125,Rage against the machines: does foreign automation harm developing countries? Study case of Indonesia-Japan,Dense,0.08333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+126,Proses Pembuangan Besi dari Larutan PLS Bijih Nikel Laterit dengan Menggunakan Kalsium Karbonat pada Konsentrasi 10% dan Konsentrasi 15%,Dense,0.5454545454545454,1.0,1.0,1.0,1.0,1.0,1.0,C
+127,Extension Chamber pada Floating Oscillating Water Column dengan Simulasi Numerik untuk Optimalisasi dalam Menghasilkan Energi Listrik,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+128,Pengaruh pengaturan konsentrasi naoh dan suhu reaksi terhadap kualitas sabun antibakteri berbasis virgin coconut oil dan mikroalga spirulina platensis,Dense,0.625,1.0,1.0,1.0,1.0,1.0,1.0,C
+129,Uji Validitas Stetoskop Digital Stemoscope sebagai Alat Bantu Diagnostik Tuberkulosis,Dense,0.7777777777777778,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,C
+130,Analisis atas Hubungan antara Resilience dan Reduced Audit Quality Practice (RAQP) dalam Peran Paradigma Stres (Studi Empiris Terhadap Auditor Eksternal di Indonesia),Dense,0.7333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+131,Real-time Model Bahasa Isyarat Indonesia (BISINDO) Recognition dengan Metode Long Short-Term Memory (LSTM) dan Streamlit,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+132,Fungsi pajak dalam PMK 158/PMK.02/2016 perubahan dari PMK 218/PMK.02/2014 tentang perubahan tata cara pembayaran kembali (reimbursemenet) pajak pertambahan nilai atau pertambahan nilai dan pajak penjualan atas barang mewah atas perolehan barang kena pajak kepada kontraktor dalam kegiatan usaha hulu minyak dan gas bumi terhadap pengaturan gross split pada hulu minyak dan gas bumi,Dense,0.5384615384615384,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,C
+133,"Pemisahan Asam Palmitat Bebas dalam Minyak Sawit dengan Ekstraksi Menggunakan Deep Eutectic Solvent Berbasis Kolin Klorida dan Tiga Hydrogen Bond Donor: Butandiol, Heksandiol, dan Oktandiol",Dense,0.65,1.0,1.0,1.0,1.0,1.0,1.0,C
+134,"Perbedaan pengetahuan orang tua dalam pemeliharaan kesehatan gigi dan mulut anak sebelum dan setelah pemberian media visual secara daring (Evaluasi di masa pandemi covid-19 melalui komunikasi, informasi, dan edukasi)",Dense,0.95,1.0,1.0,1.0,1.0,1.0,1.0,C
+135,Pengaruh kesadaran dan citra sponsorship pada hubungan keterlibatan olahraga niat pembelian konsumen,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,C
+136,Faktor-faktor yang berhubungan dengan manajemen diri penyakit diabetes melitus tipe 2 pada peserta JKN di wilayah Jakarta Selatan tahun 2019,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+137,Ugliness sebagai pertimbangan estetika dalam arsitektur: studi kasus: penggusuran wilayah Kalijodo,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,C
+138,Analisis yuridis mengenai kepailitan yang dimohonkan oleh anggota koperasi terhadap badan hukum koperasi: studi kasus putusan no.07/Pailit/2013/Pn.Niaga.Smg,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,C
+139,"Analisis hubungan faktor-faktor bahaya psikososial terhadap tingkat stres kerja pada guru: studi pada SDN A, B, C, D dan SDS X tahun 2019",Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+140,Permodelan perilaku keruntuhan partikel tanah menggunakan metode Smoothed Particle Hydrodinamics (SPH),Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+141,Pengaruh Kualitas Institusi terhadap Stok FDI di ASEAN Menggunakan Metode GMM dan Panel ARDL,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+142,Amplitudo fotoproduksi kaon dengan spin 3/2 dan 5/2 murni,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+143,Perancangan sistem keamanan untuk starter sepeda motor dengan protokol berbasis kriptografi asimetrik menggunakan smartphone android dan arduino,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,C
+144,Pengaruh umur pada beton daur ulang terhadap cepat rambat gelombang ultrasonik,Dense,0.7777777777777778,0.0,0.0,0.0,0.0,0.0,,C
+145,Analysis on Blockchain Algorithm Used in Bitcoin System,Dense,0.2,1.0,1.0,1.0,1.0,1.0,1.0,C
+146,Faktor-faktor yang berhubungan dengan hipertensi yang belum terdiagnosis pada lansia di Indonesia: analisis Data Riskesdas 2018,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,C
+147,Faktor Determinan Pemberian ASI Eksklusif Hingga Usia Minimal 5 Bulan pada Anak Usia 6-23 Bulan di Indonesia (Analisis Data Sekunder IFLS-5 Tahun 2014),Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+148,Evaluasi ekstrak daun mahkota dewa (Phaleria macrocarpa) dalam kitosan nanopartikel terhadap gambaran nekrosis hati mencit yang diberi dextran sodium sulfat,Dense,0.7647058823529411,1.0,1.0,1.0,1.0,1.0,1.0,C
+149,Pengaruh Penambahan Limbah Plastik Multilayer Berbasis Polipropilena dan Lignin dengan Variabel Waktu Pengadukan dalam Bitumen Menggunakan Metode Hot Melt Mixing Terhadap Sifat Campuran Polymer Modified Bitumen,Dense,0.55,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+150,Efek Kardioproteksi Ekstrak Etanol-Air Daun Pegagan (Centella asiatica) terhadap Kadar Nitrit Jantung Tikus pasca-injeksi Isoproterenol Dosis Tinggi,Dense,0.6111111111111112,1.0,1.0,1.0,1.0,1.0,1.0,C
+151,Studi pengaruh ion kalsium (Ca2+) terhadap struktur kromosom limfosit manusia dengan teknik GTL-banding dan karyotyping,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+152,Evaluasi Hasil Uji Kesesuaian pada Modalitas Pesawat Sinar-X Radiografi Umum dan Mobile di Indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+153,Tolok ukur alasan pemberian dispensasi kawin,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+154,Prinsip koeksistensi damai ( 和平共处五项原则): strategi diplomasi RRT dalam perjanjian dwikewarganegaraan RI-RRT(1955-1980),Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,C
+155,Partai Front de Liberation Nationale (FLN) di Aljazair Tahun 1954 -1990/حزب جبهة التحرير الوطني في الجزائر سنة 1954-1990,Dense,0.4666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,C
+156,Identifikasi faktor-faktor dominan dalam proses pelelangan yang mempengaruhi besar jaminan penawaran pada proyek konstruksi di Indonesia,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+157,Faktor-Faktor yang Berhubungan dengan Ketahanan Pangan Rumah Tangga Selama Pandemi COVID-19 dan Kaitannya Terhadap Kebiasaan Konsumsi Siswa SMAN Terpilih Kabupaten Lampung Barat Tahun 2020,Dense,0.9444444444444444,1.0,1.0,1.0,1.0,1.0,1.0,C
+158,Analisis pendekatan ex-ante dalam pertimbangan penentuan sata pembanding internal pada penerapan prinsip kewajaran dan kelaziman usaha: studi kasus PT X tahun pajak 2019,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,C
+159,Analisis Aliran Minyak Berat Melalui Pipa Horizontal Dengan Sambungan T Menggunakan Simulasi Fluida Komputasi Untuk Beberapa Variasi Diameter,Dense,0.5833333333333334,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+160,Kelanjutan Kerja Sama Pengembangan Bersama Pesawat Jet Tempur KFX/IFX Indonesia dan Korea Selatan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+161,Ekstraksi rimpang temulawak (curcuma xanthorrhiza roxb) dengan natural deep eutectic solvent berbasis kolin klorida dengan gula alkohol menggunakan ultrasound assisted extraction,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+162,"Pola spasial kerentanan airtanah dangkal di DAS Cijurey, Kabupaten Majalengka, Provinsi Jawa Barat",Dense,0.5833333333333334,1.0,1.0,1.0,1.0,1.0,1.0,C
+163,Analisis jumlah armada kapal tunda dengan metode simulasi event diskrit: studi kasus Pelabuhan Tanjung Priok (PT. Pelindo Regional 2),Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,C
+164,Analisis Performa EFCM dengan BERT sebagai Representasi Teks pada Pendeteksian Topik,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+165,Studi penggunaan SnO2 sebagai electron transport layer pada sel surya perovskite,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+166,Evaluasi pengaruh agen pembentuk pori terhadap hidrogel kitosan-poli (N-vinil-pirrolidon) full-IPN sebagai sediaan sistem penghantar obat mengapung,Dense,0.7058823529411765,1.0,1.0,1.0,1.0,1.0,1.0,C
+167,Perbandingan Hukum Perubahan Jenis Kelamin Indonesia dengan Inggris Raya dan Iran,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,C
+168,Label kolorimetri menggunakan ekstrak bunga ruellia simplex untuk mendeteksi kesegaran ikan,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+169,"Hubungan antara Jenis Anestesia, Jenis Operasi, dan Durasi Operasi terhadap Hipotermia Pascabedah pada Pasien Geriatri",Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+170,CPU cooler design based on water cooling combined with heat pipe,Dense,0.375,1.0,1.0,1.0,1.0,1.0,1.0,C
+171,Rancang Bangun Sistem Pendeteksi Makanan Banyak Objek Menggunakan YOLOv5 pada Aplikasi Mobile Berbasis Flutter,Dense,0.36363636363636365,1.0,1.0,1.0,1.0,1.0,1.0,C
+172,Pengaruh puasa terhadap biomarker anti-ageing PGC-1a dengan kelinci New Zealand White sebagai model,Dense,0.4166666666666667,1.0,1.0,1.0,1.0,1.0,1.0,C
+173,Ableism Dan Pembentukan Kekerasan Simbolik terhadap Disabilitas (Studi Terhadap Representasi Atlet dengan Disabilitas dalam Film Rising Phoenix),Dense,0.9,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,C
+174,Perlindungan Kesehatan Reproduksi Perempuan di Bawah Umur Dalam Pemeriksaan Forensik sebagai Korban Kekerasan Seksual (Analisis Kasus Putusan No. 1298 K/Pid.Sus/2017),Dense,0.7647058823529411,1.0,1.0,1.0,1.0,1.0,1.0,C
+175,"Karakterisasi reservoar karbonat dengan menggunakan analisis nuclear magnetic resonance (NMR) logging pada lapangan hidrokarbon ""c""",Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+176,Analisis kemacetan Jakarta di sepanjang Jalan Jenderal Sudirman dengan membandingkan waktu tempuh dan Tomtom Traffic Index,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,C
+177,Pengaruh Jumlah Spot Weld pada Crashworthiness Struktur Tabung Berdinding Tipis Berpenampang Bulat,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+178,Centre of Main Interests (COMI) sebagai Titik Taut Penentu Yurisdiksi Pengadilan Asing pada Permohonan Pengakuan Foreign Insolvency Proceedings,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,C
+179,Pengaruh variasi pencampuran lumpur dan limbah padat organik pada proses biodrying,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,C
+180,Hubungan antara Tipe Insecure Attachment dengan Perilaku Electronic Intrusion: Studi pada Dewasa Muda dalam Hubungan Pacaran,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,C
+181,Behavioral elements in the interplay of sovereign risk indicators and capital flows,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,C
+182,Pengaruh Variasi Diameter Downcomer Pada Proses Air Entrainment Menggunakan Vertical Plunging Water Jet Dengan Ketinggian Jet 22 Cm Di Atas Permukaan Air,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,C
+183,Potensi Perjanjian Tertutup (Tying Agreement) Pada Metode Pembayaran Platform Pembelian Tiket Bioskop Melalui Aplikasi TIX ID,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+184,"Faktor Risiko Kejadian Diare pada Balita di Wilayah Kerja UPT Puskesmas Cibodasari Kecamatan Cibodas, Kota Tangerang Tahun 2022",Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,C
+185,Analisis Biofiksasi CO2 Pada Mikrolaga Synechococcus HS-9 dengan Variasi Konsentrasi CO2 pada Rectangular Airlift Photobioreactor,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+186,Faktor-Faktor yang Memengaruhi Penggunaan YouTube Premium sebagai Layanan Video on Demand Menggunakan Konsep UTAUT-2,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,C
+187,"Penapisan virtual metabolit sekunder Invertebrata Laut Indonesia dengan target Reseptor dan Protease Covid-19 (SARS CoV-2) : ACE2, TMPRSS2 dan 3CLPro",Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+188,Perbandingan Pengembangan Software Product Line Engineering terhadap Pendekatan Tradisional pada Supply Chain Management System,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+189,Hubungan antara Pemenuhan Kebutuhan Relatedness dalam Kebutuhan Psikologis Dasar dan Fear of Missing Out pada Mahasiswa Baru,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+190,Implementasi Kebijakan Insentif Pajak Penjualan atas Barang Mewah Ditanggung Pemerintah Bagi Sektor Industri Otomotif di Indonesia pada Masa Pandemi Covid-19,Dense,0.8125,1.0,1.0,1.0,1.0,1.0,1.0,C
+191,"Analisis deteksi molekuler tuberkulosis dari sampel urin menggunakan multiplex PCR dengan gen deteksi ESAT6, IS6110, dan MPT64",Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+192,Hubungan kualitas kehidupan kerja perawat pelaksana dengan gangguan muskuloskeletal akibat kerja,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,C
+193,"Analisis Struktur pada Singkapan Formasi Cipamag, Tanjung Layar, Kabupaten Lebak, Provinsi Banten",Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,C
+194,Risiko spesifik bisnis dan volatilitas pasar saham sebagai estimator risiko makroekonomi Indonesia periode 2004-2020,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,C
+195,Evaluasi implementasi ISO 20000 proses service delivery: studi kasus pada Pusat Sistem Informasi dan Teknologi Keuangan,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,C
+196,Deskripsi Program Fasilitator Dampak Sosial di Yayasan Dampak Sosial Indonesia dalam Mempersiapkan Pemuda Menjadi Agen Perubahan,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,C
+197,Studi Analisis Putusan Mengenai Perkawinan Beda Agama Antara Agama Islam dan Agama Kristen di Indonesia Berdasarkan Penetapan Nomor 71/PDT.P/2017/PN.BLA,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,C
+198,"Pengaruh Variasi Kedalaman Downcomer dengan Proses Air entrainment pada Vertical Plunging Water Jet menggunakan Downcomer yang Tercelup dengan Ketinggian Jet 28 Cm dari Permukaan Air dan menggunakan variasi diameter downcomer, diameter nozzel",Dense,0.5294117647058824,0.0,1.0,0.25,0.43067655807339306,1.0,4.0,C
+199,Pengaruh sekretom sel punca mesenkimal tali pusat terhadap ekspresi reseptor TRAIL pada sel glioblastoma multiforme (GBM),Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,C
+0,penilaian model bisnis startup berkelanjutan metode perangkat dinamis,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+1,kajian dampak peran religiusitas intensi memilih produk halal theory reasoned action religious commitment inventory kalangan pemuda islam indonesia,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+2,penilaian efek frekuensi preparasi sterilisasi perubahan morfologi file endodontik ni ti hand use,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+3,kajian spasial cakupan persalinan fasilitas medis provinsi papua barat tahun,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+4,penerapan modul notification software product line engineering perangkat lunak amanah,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,S
+5,keterkaitan faktor sosiodemografis gejala motorik pasien parkinsonisme rsup nasional dr cipto mangunkusumo jakarta,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+6,desain bangun perangkat monitoring electromyography emg nirkabel pendeteksi aktivitas otot pasien parkinson,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+7,pemanfaatan raspberry pi android basis pembangunan perangkat lunak monitoring konsumsi bahan bakar perilaku berkendara obd ii port kendaraan roda empat cc,Dense,0.8095238095238095,1.0,1.0,1.0,1.0,1.0,1.0,S
+8,komparasi biaya tahap konstruksi implementasi dinding beton pracetak bata ringan konstruksi dinding perimeter kasus proyek gedung jakarta,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,S
+9,implementasi augmented reality perangkat automasi bangunan,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+10,keterkaitan dukungan keluarga instrumental kepatuhan minum obat penderita tb kota bogor,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+11,pembuatan virtual power plant kawasan bisnis sudirman central business district scbd mempertimbangkan ekonomi kadar co2,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+12,izis naskah drama taufiq al hakim mitologi mesir,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+13,pemilihan tempat lokasi terbaik pos pemadam kebakaran baru kota jakarta timur,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+14,dampak pendampingan izi menggunakan telehealth pengetahuan asupan zat gizi mmakro karyawan status gizi wilayah telkom bekasi tahun,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+15,penilaian kebijakan pemanfaatan alokasi dana cukai tembakau kabupaten karawang jawa barat,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+16,perangkat perangkat lunak penjadwalan hybrid work menggunakan web software service level perusahaan pendekatan constrained optimization algorithm,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+17,ketergantungan spasial mutu hidup penduduk dki jakarta kepadatan penduduk tingkat kelurahan,Dense,0.9,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,S
+18,desain bangun perangkat notifikasi pesan identifikasi isyarat tangan pasien long short term memory lstm mediapipe,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+19,dampak pencahayaan artifisial kegiatan berdoa vihara,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+20,perwujudan konsep kategori buah bunga hewan pelajar institusi pendidikan dasar kelas jenis kelamin,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,S
+21,kajian implementasi mekanisme larangan perdagangan pasar terkontrol siasat pengendalian perdagangan spesies flora fauna dilindungi,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,S
+22,dampak kenaikan nilai versus pengurangan refund persepsi keadilan pelanggan menguji teori dual entitlement indonesia,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,S
+23,modal sosial kegiatan agrikultur perkotaan urban farming kampung berkebun rw kelurahan pajajaran kecamatan cicendo kota bandung,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,S
+24,kajian wacana homoseksualitas drama gisou no fuufu,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+25,kajian yuridis teori keadilan perlindungan pihak dirugikan perjanjian kerjasama bisnis lisan kasus putusan mahkamah agung nomor pdt,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,S
+26,faktor faktor mempengaruhi kesediaan masyarakat perangkat lunak jakarta kini jaki,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,S
+27,keterkaitan parenting style ibu self control anak usia bulan,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+28,pendeteksian kanker kolorektal convolutional neural network pendekatan transfer learning,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+29,keterkaitan asupan serat pangan harian persentase lemak tubuh dihitung metode skinfold thickness dewasa usia tahun jakarta,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,S
+30,desain bangun rangkaian switching sp4t perangkat lunak perangkat beamforming frekuensi ghz,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,S
+31,dampak penambahan coupling agent hibrida lateks pati kompatibilitas sifat mekanik produk karet alam berpenguat serat tandan kosong kelapa sawit tkks,Dense,0.95,1.0,1.0,1.0,1.0,1.0,1.0,S
+32,implementasi prinsip mengenal nasabah customer due diligence cdd pt bank dbs indonesia mencegah tindak pidana pencucian uang,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,S
+33,kajian pengaruh partisipasi global value chain tingkat tenaga kerja tingkat gaji kasus indonesia tahun,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+34,dampak nilai esg kebutuhan modal kerja kajian perusahaan listing indonesia periode,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,S
+35,perangkat kontrol absorption chiller single effect berkapasitas kw fluida kerja amonia air,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+36,kajian fitokimia uji vitro aktivitas antioksidan antidiabetes ekstrak daun jati cina senna alexandrina,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+37,keterkaitan pola persebaran kafe karakteristik pengunjungnya jalan pajajaran jalan achmad adnawijaya,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+38,kajian starting motor induksi metode autotransformer star delta stasiun mrt dukuh,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+39,kajian dampak spirituality workplace deviant behavior aparatur sipil negara jabodetabek,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+40,bentuk baru kapitalisme freeware jaringan perwujudan eksploitasi keterangan,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+41,dampak penambahan cleaning flux menggunakan sodium klorida potasium klorida sodium fluorida karakteristik paduan aluminium,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+42,pengoptimalan waktu temper proses anil normalisasi kekerasan sifat mekanis baja hsla mengurangi potensi terjadinya delay crack material,Dense,0.9411764705882353,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,S
+43,keberagaman gender performa finansial bank syariah asia tenggara asia selatan periode,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+44,dampak co2 terlarut perilaku korosi baja aisi fluida geotermal artifisial,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+45,dampak geometri pahat probeless one stage shoulder pengelasan micro friction stir spot welding fssw sambungan pelat tipis aa1100,Dense,0.9444444444444444,1.0,1.0,1.0,1.0,1.0,1.0,S
+46,kajian peningkatan keefektifan proteksi perangkat internet things iot metode shifting left security,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+47,pengoptimalan metode ekstraksi konvensional uji penghambatan aktivitas tirosinase ekstrak etanol batang litsea oppositifolia gibbs,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+48,dampak hujan potensi timbulan sampah sungai ciliwung depok,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+49,negosiasi ruang industri konfeksi menggunakan hunian permukiman tambora,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+50,keterkaitan persepsi sehat perilaku swamedikasi obat bebas masa pandemi covid pelajar universitas indonesia,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+51,kajian pengendalian intern badan kebijakan fiskal kementrian finansial,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+52,kajian pola tidur anak end stage kidney disease menjalani continuous ambulatory peritoneal dialysis rumah sakit cipto mangunkusumo,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,S
+53,pemetaan linguistik sunda masyarakat adat badui wilayah badui badui luar kajian dialektologi,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+54,dampak soft total quality management performa finansial non finansial pendekatan balanced scorecard usaha kecil menengah dki jakarta,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+55,dampak corporate social responsibility performa finansial perusahaan pertambangan terdaftar bursa efek indonesia tahun,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,S
+56,dampak pemberian sari buah apel malus sylvestris mill antioksidan alami mutu spermatozoa ikan kancra tor soro jam pascakriopreservasi,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+57,dampak tingkat stres perubahan indeks massa tubuh pelajar tahun pertama fakultas kedokteran universitas indonesia,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+58,mutu layanan stasiun sudirman stasiun terpadu antarmoda transportasi,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,S
+59,pengenalan karakteristik sel stromal pulpa gigi sulung permanen subjek normal pasien celah bibir palatum ekspresi gen cux1,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,S
+60,dampak gamification customer brand engagement game farm traveloka,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+61,dampak foreign direct investment fdi investasi pemerintah provinsi indeks pembangunan manusia ipm provinsi indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+62,perlindungan pemegang unit penyertaan kasus pembubaran likuidasi reksa dana otoritas jasa finansial kasus pt minna padi aset pengelolaan,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,S
+63,keterkaitan tuntutan emosional kerja kelelahan mental awak kabin indonesia,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+64,dampak generativity minat berkunjung generasi museum seni rupa keramik jakarta mediasi ekspektasi pengalaman dorongan,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+65,kalkulasi pengoptimalan overall thermal tranfer value gedung perkuliahan tangerang selatan,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+66,kajian masalah terkait obat remdesivir pasien covid rumah sakit universitas indonesia tahun,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+67,pembangunan fitur data gathering data retrieval website iluni12 channel,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+68,keterkaitan dukungan sosial daring kesepian pelajar,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+69,komparasi prakiraan penurunan tulang bukal lingual klinis radiografis pasien periodontitis rskgm universitas indonesia,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+70,dampak diferensiasi elemen lingkungan titik rujukan proses wayfinding masa pandemi,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+71,kajian dampak key opinion leadership beauty blogger instagram pembelian online produk kecantikan,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+72,keterkaitan tingkat konsumsi protein hewani karies gigi molar permanen kajian anak usia tahun jakarta pusat,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+73,kajian service quality perangkat lunak pedulilindungi masa pandemi covid dki jakarta,Dense,0.7272727272727273,1.0,1.0,1.0,1.0,1.0,1.0,S
+74,kajian layanan sosial human service organization upaya pemenuhan hak anak terlantar deskriptif yayasan peduli anak lombok barat nusa tenggara barat,Dense,0.9444444444444444,1.0,1.0,1.0,1.0,1.0,1.0,S
+75,dampak work home job satisfaction work life balance karyawan generasi jabodetabek pandemi covid,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+76,dampak openness experience social dominance orientation transprejudice indonesia,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+77,kajian perusahaan keluarga agency cost perusahaan non finansial bursa efek indonesia tahun,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+78,kajian perbedaan praktik kebersihan tangan hand hygiene behaviors manajemen limbah masker pelajar smpn kota depok pandemi covid,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,S
+79,gambaran penerapan program keluarga berencana penggunaan alat kontrasepsi masa pandemi kota surakarta,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+80,dampak stres performa akademik pelajar tahap akademik fakultas kedokteran universitas indonesia,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+81,keterkaitan intensitas nyeri dismenorea perilaku self care remaja kota depok,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+82,kajian yuridis penyelesaian status karyawan perusahaan relokasi,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+83,dampak impregnasi nano al2o3 kevlar jumlah lapisannya ketahanan balistik komposit laminat hybrid,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+84,kajian efisiensi turbin arus perairan selat alas simulasi numerik,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+85,dampak penambahan polyethylene glycol surfaktan konduktivitas termal fluida terdispersi partikel mikro menggunakan karbon arang tempurung kelapa sawit,Dense,0.9375,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,S
+86,dampak jarak penyinaran kekuatan tarik diametral material restorasi resin komposit alkasit,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+87,kajian program restrukturisasi pt asuransi jiwasraya dipindahkan ifg life berindikasi melanggar hukum,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+88,extension chamber floating oscillating water column simulasi numerik optimalisasi menghasilkan tenaga kelistrikan,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+89,dampak pengaturan konsentrasi naoh suhu reaksi mutu sabun antibakteri menggunakan virgin coconut oil mikroalga spirulina platensis,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,S
+90,kajian keterkaitan resilience reduced audit quality practice raqp peran paradigma stres empiris auditor eksternal indonesia,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,S
+91,real time model linguistik isyarat indonesia bisindo recognition metode long short term memory lstm streamlit,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+92,fungsi pajak pmk pmk perubahan pmk pmk perubahan tata cara transaksi bayar kembali reimbursemenet pajak pertambahan nilai pertambahan nilai pajak transaksi jual barang mewah perolehan barang kena pajak kontraktor kegiatan usaha hulu minyak gas bumi pengaturan gross split hulu minyak gas bumi,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+93,pemisahan asam palmitat bebas minyak sawit ekstraksi deep eutectic solvent menggunakan kolin klorida tiga hydrogen bond donor butandiol heksandiol oktandiol,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+94,perbedaan pengetahuan orang tua pemeliharaan medis gigi mulut anak pemberian media visual daring penilaian masa pandemi covid komunikasi keterangan edukasi,Dense,0.85,1.0,1.0,1.0,1.0,1.0,1.0,S
+95,dampak kesadaran gambar sponsorship keterkaitan keterlibatan olahraga niat pembelian pelanggan,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,S
+96,faktor faktor berhubungan pengelolaan diri gangguan diabetes melitus tipe peserta jkn wilayah jakarta selatan tahun,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+97,kajian yuridis kepailitan dimohonkan anggota koperasi badan hukum koperasi kasus putusan no pailit pn niaga smg,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+98,kajian keterkaitan faktor faktor bahaya psikososial tingkat stres kerja guru sdn sds tahun,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+99,dampak mutu institusi stok fdi asean metode gmm panel ardl,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+100,pembuatan perangkat proteksi starter sepeda motor protokol menggunakan kriptografi asimetrik smartphone android arduino,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+101,dampak umur beton daur ulang cepat rambat gelombang ultrasonik,Dense,0.8888888888888888,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,S
+102,faktor faktor berhubungan hipertensi terdiagnosis lansia indonesia kajian data riskesdas,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+103,faktor determinan pemberian asi eksklusif usia minimal bulan anak usia bulan indonesia kajian data sekunder ifls tahun,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+104,penilaian ekstrak daun mahkota dewa phaleria macrocarpa kitosan nanopartikel gambaran nekrosis hati mencit diberi dextran sodium sulfat,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,S
+105,dampak penambahan limbah plastik multilayer menggunakan polipropilena lignin variabel waktu pengadukan bitumen metode hot melt mixing sifat campuran polymer modified bitumen,Dense,0.9473684210526315,1.0,1.0,1.0,1.0,1.0,1.0,S
+106,dampak ion kalsium ca2 struktur kromosom limfosit manusia teknik gtl banding karyotyping,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+107,penilaian uji kesesuaian modalitas pesawat sinar radiografi umum mobile indonesia,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+108,prinsip koeksistensi damai 和平共处五项原则 siasat diplomasi rrt perjanjian dwikewarganegaraan ri rrt,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+109,pengenalan faktor faktor dominan proses pelelangan mempengaruhi besar jaminan penawaran proyek konstruksi indonesia,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+110,faktor faktor berhubungan ketahanan pangan rumah tangga pandemi covid kaitannya kebiasaan konsumsi pelajar sman terpilih kabupaten lampung barat tahun,Dense,0.9444444444444444,1.0,1.0,1.0,1.0,1.0,1.0,S
+111,kajian pendekatan ex ante pertimbangan pemilihan sata pembanding internal implementasi prinsip kewajaran kelaziman usaha kasus pt tahun pajak,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+112,kajian aliran minyak berat pipa horizontal sambungan simulasi fluida komputasi variasi diameter,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+113,kelanjutan kerja sama pembangunan bersama pesawat jet tempur kfx ifx indonesia korea selatan,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+114,ekstraksi rimpang temulawak curcuma xanthorrhiza roxb natural deep eutectic solvent menggunakan kolin klorida gula alkohol ultrasound assisted extraction,Dense,1.0,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,S
+115,kajian jumlah armada kapal tunda metode simulasi event diskrit kasus pelabuhan tanjung priok pt pelindo regional,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,S
+116,kajian performa efcm bert representasi naskah pendeteksian topik,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+117,penilaian dampak agen pembentuk pori hidrogel kitosan poli vinil pirrolidon full ipn sediaan perangkat penghantar obat mengapung,Dense,0.8235294117647058,1.0,1.0,1.0,1.0,1.0,1.0,S
+118,komparasi hukum perubahan jenis kelamin indonesia inggris raya iran,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+119,keterkaitan jenis anestesia jenis operasi durasi operasi hipotermia pascabedah pasien geriatri,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+120,desain bangun perangkat pendeteksi makanan objek yolov5 perangkat lunak mobile menggunakan flutter,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,S
+121,dampak puasa biomarker anti ageing pgc 1a kelinci new zealand white model,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+122,perlindungan medis reproduksi perempuan bawah umur pemeriksaan forensik korban kekerasan seksual kajian kasus putusan no pid sus,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,S
+123,karakterisasi reservoar karbonat kajian nuclear magnetic resonance nmr logging lapangan hidrokarbon,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+124,kajian kemacetan jakarta sepanjang jalan jenderal sudirman membandingkan waktu tempuh tomtom traffic index,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+125,dampak jumlah spot weld crashworthiness struktur tabung berdinding tipis berpenampang bulat,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+126,dampak variasi pencampuran lumpur limbah padat organik proses biodrying,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+127,keterkaitan tipe insecure attachment perilaku electronic intrusion dewasa muda keterkaitan pacaran,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+128,dampak variasi diameter downcomer proses air entrainment vertical plunging water jet ketinggian jet cm permukaan air,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+129,potensi perjanjian tertutup tying agreement metode transaksi bayar platform pembelian tiket bioskop perangkat lunak tix id,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+130,kajian biofiksasi co2 mikrolaga synechococcus hs variasi konsentrasi co2 rectangular airlift photobioreactor,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+131,faktor faktor memengaruhi penggunaan youtube premium pelayanan video demand konsep utaut,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+132,komparasi pembangunan software product line engineering pendekatan tradisional supply chain management system,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+133,keterkaitan pemenuhan kebutuhan relatedness kebutuhan psikologis dasar fear missing out pelajar baru,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,S
+134,penerapan kebijakan insentif pajak transaksi jual barang mewah ditanggung pemerintah sektor industri otomotif indonesia masa pandemi covid,Dense,0.8235294117647058,1.0,1.0,1.0,1.0,1.0,1.0,S
+135,kajian pendeteksian molekuler tuberkulosis sampel urin multiplex pcr gen pendeteksian esat6 is6110 mpt64,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,S
+136,keterkaitan mutu kehidupan kerja perawat pelaksana gangguan muskuloskeletal akibat kerja,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,S
+137,kajian struktur singkapan formasi cipamag tanjung layar kabupaten lebak provinsi banten,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+138,penilaian penerapan iso proses service delivery kasus pusat perangkat keterangan teknologi finansial,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+139,deskripsi program fasilitator pengaruh sosial yayasan pengaruh sosial indonesia mempersiapkan pemuda agen perubahan,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+140,kajian putusan perkawinan beda agama agama islam agama kristen indonesia penetapan nomor pdt pn bla,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+141,dampak variasi kedalaman downcomer proses air entrainment vertical plunging water jet downcomer tercelup ketinggian jet cm permukaan air variasi diameter downcomer diameter nozzel,Dense,0.9411764705882353,0.0,1.0,0.3333333333333333,0.5,1.0,3.0,S
+142,dampak sekretom sel punca mesenkimal tali pusat ekspresi reseptor trail sel glioblastoma multiforme gbm,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+143,efek mediasi gambar halal marketplace online niat pelanggan muslim berlangganan kembali marketplace online kasus tokopedia salam,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+144,kajian dampak transaksi pinjam meminjam efek pt kliring penjaminan efek indonesia indeks nilai saham gabungan ihsg volume perdagangan saham nilai transaksi perdagangan saham tahun,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+145,pemodelan numerik pencemar organik danau kenanga menggunakan prisip kesetimbangan massa,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+146,efek narsisisme persepsi pelajar akuntansi praktik profesional etis usia gender variabel moderasi,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+147,kajian dampak annealing kemampubentukan lembaran sandwich aluminium ubc ldpe uji stretching media grease,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+148,kajian potensi perpindahan moda akibat pengoperasian jaringan angkutan massal rel jabodetabek tarif integrasi,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+149,kajian investasi emas alat hedging mengatasi risiko inflasi risiko nilai tukar negara turki indonesia malaysia tahun,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+150,peran fleksibilitas kognitif mediasi keterkaitan mindfulness adaptabilitas karier,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+151,kajian tekno ekonomi penetrasi plts bess pltmg existing wilayah eksplorasi gas bumi pulau pagerungan besar,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,S
+152,kajian dampak pengelolaan modal kerja profitabilitas perusahaan kasus perusahaan manufaktur terdaftar bursa efek indonesia tahun,Dense,0.7857142857142857,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,S
+153,kajian perangkat proteksi pengelolaan keselamatan kebakaran kantor pusat pt xyz jakarta tahun,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+154,peningkatan nilai densitas propelan komposit ap htpb al performa roket model sphere packing volume,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+155,dampak siasat message framing message personalization konten promosi bukalapak mobile application push notification customer purchase intention mediasi perceived value product pelanggan perangkat lunak bukalapak,Dense,0.7727272727272727,1.0,1.0,1.0,1.0,1.0,1.0,S
+156,kajian faktor faktor memengaruhi sikap intensi pembelian kembali makanan organik millennials,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+157,wisata kelam sisi wisata budaya bibliografi beranotasi,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+158,kajian perangkat persediaan bahan baku perusahaan manufaktur perhiasan leadtime stokastik,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+159,kajian peranan audit internal implementasi prinsip syariah kasus perusahaan badan zakat nasional baznas,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+160,peran gamification meningkatkan brand engagement perangkat lunak shopee,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+161,pembangunan perangkat penggantian kolf pengaturan cairan infus pengendali jarak jauh,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+162,komparasi rerata faktor risiko kehilangan gigi subjek usia tahun radiograf panoramik digital,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+163,kajian risiko investasi pembangunan kelistrikan geothermal indonesia,Dense,0.5714285714285714,1.0,1.0,1.0,1.0,1.0,1.0,S
+164,peran cognitive flexibility pengalaman mengajar kesiapan pengajaran literasi daring guru institusi pendidikan dasar kelas rendah,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,S
+165,keterkaitan pengetahuan perilaku keluarga merawat anggota keluarga gejala covid jabodebek,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+166,keterkaitan pengalaman buruk masa kecil ide bunuh diri pelajar,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,S
+167,dampak risiko kebangkrutan penghindaran pajak moderasi independensi dewan komisaris,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+168,kajian implementasi good corporate governance perusahaan startup kasus pt kioson komersial indonesia tbk,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+169,sintesis katalis heterogen ni ceo2 nr silika gel identifimasi dampaknya konversi co2 metana,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+170,preparasi fotoanoda bivo4 tio2 termodifikasi mediator redoks pewarna organik copper ii meso tetra karboksifenil porfirin cutcpp ko katalis perangkat lunak fotooksidasi air,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+171,dampak efek perlindungan hipoksia hipobarik intermiten kadar dikarbonil jaringan hati tersimpan tikus sprague dawley,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+172,dampak kekuatan magnet recovery nikel matte pengoptimalan hap magnetic separator metode penanganan produk undersize granulasi pt vale indonesia tbk,Dense,0.8947368421052632,1.0,1.0,1.0,1.0,1.0,1.0,S
+173,penilaian mutu air ikan indikator situ salam perguruan tinggi universitas indonesia depok jawa barat,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,S
+174,dugaan praktik menjual rugi potongan nilai diskon commerce pt shopee indonesia berdampak bisnis ritel,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+175,pemilihan estimasi berat maksimum lepas landas pesawat terbang kategori komuter penumpang mesin penggerak baling baling kondisi lapangan terbang,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,S
+176,keterkaitan riwayat kekerasan fisik prestasi belajar pelajar institusi pendidikan menengah kecamatan beji depok tahun,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,S
+177,kajian kelimpahan mikroplastik insang saluran pencernaan ikan sapu sapu pterygoplichtys pardalis castelnau air sedimen ciliwung daerah tanjung barat daerah mt haryono jakarta selatan,Dense,0.9523809523809523,1.0,1.0,1.0,1.0,1.0,1.0,S
+178,dampak penambahan antioksidan glutation medium maturasi oosit domba garut ovis aries mutu oosit pascavitrifikasi,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+179,keterkaitan mindfulness stres akademik pelajar tingkat akhir,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,S
+180,mempertahankan daya saing angkatan kerja indonesia mengurangi kesenjangan keterampilan reformasi pengajaran,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+181,kajian batasan tanggung jawab penyedia platform commerce user generated content penyelenggara sarana perdagangan perangkat elektronik surat edaran menteri kominfo no tahun,Dense,0.9047619047619048,1.0,1.0,1.0,1.0,1.0,1.0,S
+182,kajian faktor faktor memengaruhi repurchase intention mobile shopping applications dampaknya price sensitivity kasus shopee,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+183,nilai ketersediaan pilihan bahan bakar memasak bukti subsidi lpg indonesia,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+184,pandangan stakeholder mutu pelayanan telepon layanan sosial anak tepsa kementerian sosial menangani permasalahan anak indonesia,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,S
+185,analisi pengaruh implementasi kebijakan road pricing pengurangan penggunaan kendaraan pribadi,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,S
+186,pengoptimalan pembuatan karakterisasi superparamagnetic iron oxide nanoparticles metode kopresipitasi,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+187,perangkat lunak spektrofotometri autofluoresensi penggolongan jaringan payudara mencit normal prekanker kanker sediaan blok parafin,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,S
+188,kajian pelaksanaan audit perangkat pengelolaan keselamatan medis kerja pt sucofindo persero,Dense,0.6363636363636364,1.0,1.0,1.0,1.0,1.0,1.0,S
+189,penerapan pemungutan pajak pertambahan nilai perdagangan perangkat elektronik online marketplace,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,S
+190,perhitungan sifat sifat optis srnbo3 srnbo3 menggunakan density functional theory dft,Dense,1.0,1.0,1.0,1.0,1.0,1.0,1.0,S
+191,dampak radiasi uv ozone performa perangkat fototermal evaporasi air menggunakan molybdenum disulfide mos2,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,S
+192,keefektifan penerapan kebijakan mutual agreement procedure salah penyelesaian sengketa pajak internasional indonesia,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,S
+193,keterkaitan status gizi diabetes melitus gestasional ibu hamil kota tidore kepulauan,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,S
+194,pemilihan premi stackelberg equilibrium asuransi umum diferensiasi produk,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,S
+195,kajian dampak faktor faktor commerce system success model intention reuse perangkat lunak zalora indonesia,Dense,0.6923076923076923,1.0,1.0,1.0,1.0,1.0,1.0,S
+196,ekstraksi silika terak feronikel proses hidrotermal pelindian presipitasi perangkat lunak absorbent logam berat,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,S
+197,dampak faktor faktor teknologi sosial individu security privacy bank digital,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,S
+198,kajian implementasi repatriasi deklarasi luar negeri faktor pendukung penghambat kebijakan program pengungkapan sukarela tahun,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,S
+199,kajian dampak indikator keunggulan posisional performa perusahaan usaha mikro kecil menengah umkm industri telekomunikasi indonesia,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,S
+0,evaluation model bisnis startup berkelanjutan metode system dinamis,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+1,analysis effect peran religiusitas intensi memilih produk halal theory reasoned action religious commitment inventory kalangan pemuda islam indonesia,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+2,analysis spasial cakupan persalinan fasilitas health provinsi papua barat tahun,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+3,implementation modul notification software product line engineering application amanah,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+4,design bangun system monitoring electromyography emg nirkabel pendeteksi aktivitas otot pasien parkinson,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+5,pemanfaatan raspberry pi android basis development application monitoring konsumsi bahan bakar perilaku berkendara obd ii port vehicle roda empat cc,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+6,comparison biaya tahap konstruksi application dinding beton pracetak bata ringan konstruksi dinding perimeter kasus proyek gedung jakarta,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+7,application augmented reality system automasi bangunan,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+8,effect pendampingan izi based telehealth pengetahuan asupan zat gizi mmakro karyawan status gizi wilayah telkom bekasi tahun,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,E
+9,system application penjadwalan hybrid work based web software service level perusahaan pendekatan constrained optimization algorithm,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+10,design bangun system notifikasi pesan recognition isyarat tangan pasien long short term memory lstm mediapipe,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+11,perwujudan konsep kategori buah bunga hewan student school dasar kelas jenis kelamin,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+12,analysis application mekanisme larangan perdagangan pasar terkontrol strategy pengendalian perdagangan spesies flora fauna dilindungi,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,E
+13,effect kenaikan price versus pengurangan refund persepsi keadilan consumer menguji teori dual entitlement indonesia,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,E
+14,design bangun rangkaian switching sp4t application system beamforming frekuensi ghz,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,E
+15,application prinsip mengenal nasabah customer due diligence cdd pt bank dbs indonesia mencegah tindak pidana pencucian uang,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,E
+16,analysis impact partisipasi global value chain tingkat tenaga kerja tingkat gaji kasus indonesia tahun,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+17,effect nilai esg kebutuhan modal kerja analysis perusahaan listing indonesia periode,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+18,analysis effect spirituality workplace deviant behavior aparatur sipil negara jabodetabek,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+19,bentuk baru kapitalisme freeware network perwujudan eksploitasi information,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+20,effect penambahan cleaning flux based sodium klorida potasium klorida sodium fluorida karakteristik paduan aluminium,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,E
+21,keberagaman gender performance financial bank syariah asia tenggara asia selatan periode,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+22,analysis peningkatan effectiveness security perangkat internet things iot metode shifting left security,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+23,relationship persepsi sehat perilaku swamedikasi obat bebas masa pandemi covid student universitas indonesia,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+24,analysis pengendalian intern badan kebijakan fiskal kementrian financial,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+25,effect soft total quality management performance finansial non finansial pendekatan balanced scorecard usaha kecil menengah dki jakarta,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+26,effect corporate social responsibility performance financial perusahaan pertambangan terdaftar bursa efek indonesia tahun,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,E
+27,effect pemberian sari buah apel malus sylvestris mill antioksidan alami quality spermatozoa ikan kancra tor soro jam pascakriopreservasi,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+28,effect tingkat stres perubahan indeks massa tubuh student tahun pertama fakultas kedokteran universitas indonesia,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+29,quality service stasiun sudirman stasiun terpadu antarmoda transportasi,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,E
+30,perlindungan pemegang unit penyertaan kasus pembubaran likuidasi reksa dana otoritas jasa financial kasus pt minna padi aset management,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+31,effect generativity minat berkunjung generasi museum seni rupa keramik jakarta mediasi ekspektasi pengalaman motivation,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+32,development fitur data gathering data retrieval website iluni12 channel,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+33,relationship dukungan sosial daring kesepian student,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+34,analysis effect key opinion leadership beauty blogger instagram pembelian online produk kecantikan,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+35,analysis service quality application pedulilindungi masa pandemi covid dki jakarta,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+36,analysis service sosial human service organization upaya pemenuhan hak anak terlantar deskriptif yayasan peduli anak lombok barat nusa tenggara barat,Dense,0.9411764705882353,1.0,1.0,1.0,1.0,1.0,1.0,E
+37,analysis perusahaan keluarga agency cost perusahaan non financial bursa efek indonesia tahun,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+38,analysis perbedaan praktik kebersihan tangan hand hygiene behaviors management limbah masker pelajar smpn kota depok pandemi covid,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+39,effect stres performa akademik student tahap akademik fakultas kedokteran universitas indonesia,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+40,effect penambahan polyethylene glycol surfaktan konduktivitas termal fluida terdispersi partikel mikro based karbon arang tempurung kelapa sawit,Dense,0.9375,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,E
+41,extension chamber floating oscillating water column simulasi numerik optimalisasi menghasilkan energy electricity,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+42,effect pengaturan konsentrasi naoh suhu reaksi quality sabun antibakteri based virgin coconut oil mikroalga spirulina platensis,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+43,analysis relationship resilience reduced audit quality practice raqp peran paradigma stres empiris auditor eksternal indonesia,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+44,fungsi pajak pmk pmk perubahan pmk pmk perubahan tata cara payment kembali reimbursemenet pajak pertambahan nilai pertambahan nilai pajak sales barang mewah perolehan barang kena pajak kontraktor kegiatan usaha hulu minyak gas bumi pengaturan gross split hulu minyak gas bumi,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,E
+45,perbedaan pengetahuan orang tua pemeliharaan health gigi mulut anak pemberian media visual daring evaluation masa pandemi covid komunikasi information edukasi,Dense,0.85,1.0,1.0,1.0,1.0,1.0,1.0,E
+46,effect kesadaran image sponsorship relationship keterlibatan olahraga niat pembelian consumer,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,E
+47,faktor faktor berhubungan management diri disease diabetes melitus tipe peserta jkn wilayah jakarta selatan tahun,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+48,analysis relationship faktor faktor bahaya psikososial tingkat stres kerja guru sdn sds tahun,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+49,effect quality institusi stok fdi asean metode gmm panel ardl,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+50,design system security starter sepeda motor protokol based kriptografi asimetrik smartphone android arduino,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+51,faktor faktor berhubungan hipertensi terdiagnosis lansia indonesia analysis data riskesdas,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+52,faktor determinan pemberian asi eksklusif usia minimal bulan anak usia bulan indonesia analysis data sekunder ifls tahun,Dense,0.9333333333333333,1.0,1.0,1.0,1.0,1.0,1.0,E
+53,effect penambahan limbah plastik multilayer based polipropilena lignin variabel waktu pengadukan bitumen metode hot melt mixing sifat campuran polymer modified bitumen,Dense,0.9473684210526315,1.0,1.0,1.0,1.0,1.0,1.0,E
+54,analysis pendekatan ex ante pertimbangan determination sata pembanding internal application prinsip kewajaran kelaziman usaha kasus pt tahun pajak,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+55,analysis performa efcm bert representasi text pendeteksian topik,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+56,evaluation effect agen pembentuk pori hidrogel kitosan poli vinil pirrolidon full ipn sediaan system penghantar obat mengapung,Dense,0.8235294117647058,1.0,1.0,1.0,1.0,1.0,1.0,E
+57,design bangun system pendeteksi makanan objek yolov5 application mobile based flutter,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,E
+58,perlindungan health reproduksi perempuan bawah umur pemeriksaan forensik korban kekerasan seksual analysis kasus putusan no pid sus,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+59,relationship tipe insecure attachment perilaku electronic intrusion dewasa muda relationship pacaran,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,E
+60,potensi perjanjian tertutup tying agreement metode payment platform pembelian tiket bioskop application tix id,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+61,comparison development software product line engineering pendekatan tradisional supply chain management system,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+62,relationship pemenuhan kebutuhan relatedness kebutuhan psikologis dasar fear missing out student baru,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+63,implementation kebijakan insentif pajak sales barang mewah ditanggung pemerintah sektor industri otomotif indonesia masa pandemi covid,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+64,analysis detection molekuler tuberkulosis sampel urin multiplex pcr gen detection esat6 is6110 mpt64,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+65,relationship quality kehidupan kerja perawat pelaksana gangguan muskuloskeletal akibat kerja,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+66,evaluation implementation iso proses service delivery kasus pusat system information teknologi financial,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+67,deskripsi program fasilitator impact sosial yayasan impact sosial indonesia mempersiapkan pemuda agen perubahan,Dense,0.9090909090909091,1.0,1.0,1.0,1.0,1.0,1.0,E
+68,efek mediasi image halal marketplace online niat consumer muslim berlangganan kembali marketplace online kasus tokopedia salam,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+69,analysis effect transaksi pinjam meminjam efek pt kliring penjaminan efek indonesia indeks price saham gabungan ihsg volume perdagangan saham nilai transaksi perdagangan saham tahun,Dense,0.8421052631578947,1.0,1.0,1.0,1.0,1.0,1.0,E
+70,analysis effect annealing kemampubentukan lembaran sandwich aluminium ubc ldpe uji stretching media grease,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+71,analysis potensi perpindahan moda akibat pengoperasian network angkutan massal rel jabodetabek tarif integrasi,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+72,analysis effect management modal kerja profitabilitas perusahaan kasus perusahaan manufaktur terdaftar bursa efek indonesia tahun,Dense,0.7857142857142857,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,E
+73,analysis system proteksi management keselamatan kebakaran kantor pusat pt xyz jakarta tahun,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+74,effect strategy message framing message personalization konten promosi bukalapak mobile application push notification customer purchase intention mediasi perceived value product consumer application bukalapak,Dense,0.85,1.0,1.0,1.0,1.0,1.0,1.0,E
+75,tourism kelam sisi tourism budaya bibliografi beranotasi,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+76,analysis system persediaan bahan baku perusahaan manufaktur perhiasan leadtime stokastik,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+77,analysis peranan audit internal application prinsip syariah kasus perusahaan badan zakat nasional baznas,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,E
+78,development system penggantian kolf pengaturan cairan infus pengendali jarak jauh,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+79,analysis risiko investasi development electricity geothermal indonesia,Dense,0.5714285714285714,1.0,1.0,1.0,1.0,1.0,1.0,E
+80,relationship pengalaman buruk masa kecil ide bunuh diri student,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+81,analysis application good corporate governance perusahaan startup kasus pt kioson komersial indonesia tbk,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+82,effect efek perlindungan hipoksia hipobarik intermiten kadar dikarbonil network hati tersimpan tikus sprague dawley,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+83,effect kekuatan magnet recovery nikel matte optimization hap magnetic separator metode penanganan produk undersize granulasi pt vale indonesia tbk,Dense,0.8947368421052632,1.0,1.0,1.0,1.0,1.0,1.0,E
+84,penilaian quality air ikan indikator situ salam campus universitas indonesia depok jawa barat,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+85,determination estimasi berat maksimum lepas landas pesawat terbang kategori komuter penumpang machine penggerak baling baling kondisi lapangan terbang,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+86,relationship riwayat kekerasan fisik prestasi belajar student school menengah kecamatan beji depok tahun,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,E
+87,effect penambahan antioksidan glutation medium maturasi oosit domba garut ovis aries quality oosit pascavitrifikasi,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+88,relationship mindfulness stres akademik student tingkat akhir,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,E
+89,analysis batasan tanggung jawab penyedia platform commerce user generated content penyelenggara sarana perdagangan system elektronik surat edaran menteri kominfo no tahun,Dense,0.9047619047619048,1.0,1.0,1.0,1.0,1.0,1.0,E
+90,analysis faktor faktor memengaruhi repurchase intention mobile shopping applications influence price sensitivity kasus shopee,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+91,pandangan stakeholder quality service telepon service sosial anak tepsa kementerian sosial menangani permasalahan anak indonesia,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+92,analisi impact application kebijakan road pricing pengurangan penggunaan vehicle pribadi,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,E
+93,application spektrofotometri autofluoresensi classification network payudara mencit normal prekanker kanker sediaan blok parafin,Dense,0.7692307692307693,1.0,1.0,1.0,1.0,1.0,1.0,E
+94,analysis pelaksanaan audit system management keselamatan health kerja pt sucofindo persero,Dense,0.7272727272727273,1.0,1.0,1.0,1.0,1.0,1.0,E
+95,implementation pemungutan pajak pertambahan nilai perdagangan system elektronik online marketplace,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+96,effect radiasi uv ozone performance system fototermal evaporasi air based molybdenum disulfide mos2,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+97,effectiveness implementation kebijakan mutual agreement procedure salah penyelesaian sengketa pajak internasional indonesia,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+98,analysis effect faktor faktor commerce system success model intention reuse application zalora indonesia,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+99,effect faktor faktor teknologi sosial individu security privacy bank digital,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+100,analysis application repatriasi deklarasi luar negeri faktor support penghambat kebijakan program pengungkapan sukarela tahun,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,E
+101,analysis effect indikator keunggulan posisional performa perusahaan usaha mikro kecil menengah umkm industri telekomunikasi indonesia,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+102,relationship emotional eating indeks massa tubuh student kelas xi sma charitas jakarta tahun,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+103,relationship satisfaction relationship romantis perselingkuhan daring kontrol diri moderator dewasa muda,Dense,0.9,1.0,1.0,1.0,1.0,1.0,1.0,E
+104,relationship riwayat penelantaran fisik prestasi belajar student school menengah kecamatan beji depok,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+105,augmented reality server application design bangun application augmented reality multi user based web,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+106,tanggung jawab hukum perawat praktik mandiri ditinjau hukum health analysis putusan no pid sus pn kbu,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+107,analisa design bangun system plts konfigurasi hibrid area tersedia pt palm lyionnaise jaya,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+108,structural equation model komunikasi system management keselamatan konstruksi meningkatkan performance keselamatan konstruksi,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,E
+109,analysis effect personal financial literacy personal financial behavior student jakarta bogor depok tahun,Dense,0.7272727272727273,1.0,1.0,1.0,1.0,1.0,1.0,E
+110,relationship keberadaan bakteri escherichia coli makanan jajanan kejadian diare akut anak school dasar desa sempur kota bogor tahun,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+111,analysis performance service angkutan umum kecamatan pasar minggu,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+112,effect tata kelola perusahaan pengungkapan information pengendalian internal,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+113,design desain antarmuka evaluation usability system information urologi metode user centered design,Dense,0.7272727272727273,1.0,1.0,1.0,1.0,1.0,1.0,E
+114,trust sekuler prediktor skeptisisme sains mediasi literasi sains trust sains,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+115,pemutusan relationship kerja perusahaan outsourcing analysis putusan pengadilan relationship industrial pengadilan negeri jakarta pusat no pdt sus phi pn jkt pst,Dense,0.8947368421052632,1.0,1.0,1.0,1.0,1.0,1.0,E
+116,analysis development system rekam medis elektronik klinik dr hartoyo permasalahan user pendekatan design science,Dense,0.7857142857142857,1.0,1.0,1.0,1.0,1.0,1.0,E
+117,persepsi user mutu application pedulilindungi dimensi quality service elektronik service quality masa pandemi covid,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+118,gambaran faktor risiko kematian neonatal indonesia analysis data sdki,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+119,effectiveness larutan nacl jenuh gula jenuh metode flotasi detection telur cacing usus,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+120,perkembangan lembaga persiapan kasus kasus terorisme indonesia analysis analysis putusan tindak pidana terorisme tingkat pengadilan negeri,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,E
+121,analysis effect struktur pasar performance reksadana saham indonesia tahun,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+122,design bangun system fmcw ground penetrating radar inspeksi beton frekuensi ism ghz,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+123,analysis faktor faktor berhubungan intention use service telemedicine telekonsultasi penduduk jabodetabek semasa pandemi covid tahun,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,E
+124,analysis effect penggunaan steel jacket perkuatan spun pile kebutuhan tulangan transversal spun pile,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+125,relationship durasi screen time stres student kedokteran gigi universitas indonesia pandemi covid,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+126,analysis faktor faktor pendorong data driven public sector implementation kebijakan data indonesia kementerian ppn bappenas,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+127,analysis effect penambahan polikarboksilat sodium fosfat aditif rheology modifier sifat mekanis refraktori castable konvensional,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+128,analysis effect konsumsi minuman beralkohol pengangguran kriminalitas indonesia,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+129,effect work life balance organizational citizenship behavior organizational commitment variabel mediasi karyawan kantor pusat pt bank negara indonesia persero tbk,Dense,0.9473684210526315,1.0,1.0,1.0,1.0,1.0,1.0,E
+130,analysis pelaksanaan greenshoe option peraturan otoritas jasa financial nomor pojk stabilisasi price mempermudah penawaran umum komparasi amerika serikat inggris india,Dense,0.85,1.0,1.0,1.0,1.0,1.0,1.0,E
+131,relationship tingkat pengetahuan pasien faktor risiko disease jantung koroner kejadian serangan jantung berulang rumah sakit jantung pembuluh darah harapan,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+132,impact ekonomi sosial lingkungan investasi energy terbarukan pembangkit electricity bukti empiris indonesia,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+133,analysis loyalitas penyedia service telekomunikasi peran mendasar consumer brand engagement kasus user provider,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+134,relationship price diri self esteem intensi mencari bantuan help seeking peserta magang lingkungan kerja,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+135,analysis faktor faktor memengaruhi intensi pembelian produk daging impor halal consumer muslim indonesia,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+136,validasi metode analysis rifampisin isoniazid dried blood spot kromatografi cair performance tinggi photodiode array,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+137,relationship literasi health self care pasien gagal jantung,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+138,effect self regulated learning student atlet berbakat school khusus olahragawan ragunan dki jakarta,Dense,0.7692307692307693,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,E
+139,detection segregasi aspal jalan raya universitas indonesia metode analysis diskriminan linier variabel deviasi mutlak rerata,Dense,0.8666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,E
+140,analysis effect sustainability performance financial perusahaan manufaktur negara asean,Dense,0.5555555555555556,1.0,1.0,1.0,1.0,1.0,1.0,E
+141,efektifkah mempersuasi consumer cerita peran empati mediator effect jenis short brand story intensi membeli,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,E
+142,analysis relationship parameter fisika mikrobiologi udara ruangan gejala disease infeksi saluran pernapasan akut kamar tahanan lembaga pemasyarakatan perempuan kelas iia jakarta,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+143,impact eksekusi putusan perkara pidana pertimbangan hakim aset dirampas negara sedangkan aset bukan ruang lingkup financial negara kasus first travel,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+144,application teknik pemeliharaan prediktif metode monitoring getaran analysis kecenderungan kerusakan diagnosis kerusakan pompa air penambah make up water pump instalasi pltgu,Dense,0.85,1.0,1.0,1.0,1.0,1.0,1.0,E
+145,desain analysis system suspensi vehicle fsae,Dense,0.5,1.0,1.0,1.0,1.0,1.0,1.0,E
+146,effect keberagaman direksi effectiveness pengendalian internal perusahaan,Dense,0.7142857142857143,1.0,1.0,1.0,1.0,1.0,1.0,E
+147,effect laju pendinginan logam tanah jarang dy mikrostuktur fasa intermetalik beta eutektik silikon sdas system terner al 7si 1fe,Dense,0.8947368421052632,1.0,1.0,1.0,1.0,1.0,1.0,E
+148,analysis effect zakat performance financial pemerintah daerah empiris pemerintah kabupaten kota provinsi aceh tahun,Dense,0.6923076923076923,1.0,1.0,1.0,1.0,1.0,1.0,E
+149,analysis pola user bus transjakarta,Dense,0.6,1.0,1.0,1.0,1.0,1.0,1.0,E
+150,development system penilaian ujian lisan language jepang julius algorithm latent semantic analysis,Dense,0.6666666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+151,effect kepemimpinan etis effectiveness kepemimpinan keinginan pegawai berpindah pekerjaan peran mediasi stres terkait pekerjaan pt xyz kantor pusat jakarta,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+152,tantangan application procurement katalog elektronik kementerian health masa pandemi covid,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+153,sintesis metal organic framework based zirkonium mof terimpregnasi nanopartikel perak agnps zr btc system penghantaran obat antikanker,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,E
+154,design bangun system kendali debit air based fuzzy logic control programmable logic controller plc,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+155,analysis skenario adopsi plts atap rumah tangga based model system dinamis development kebijakan,Dense,0.75,1.0,1.0,1.0,1.0,1.0,1.0,E
+156,analysis effect management modal kerja ketersediaan arus kas performance perusahaan tiga sub sektor industri terdaftar bursa efek indonesia periode,Dense,0.9473684210526315,1.0,1.0,1.0,1.0,1.0,1.0,E
+157,application unsur kelalaian perbuatan melawan hukum service medis ditinjau bedasarkan hukum health analysis putusan pn kediri nomor pdt pn kdr,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+158,relationship kecenderungan adiksi gim fungsi eksekutif behavior rating inventory executive functions language indonesia brief bi remaja sma jakarta,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+159,analysis comparison hukum tanggung jawab penyedia platform commerce pelanggaran merek indonesia amerika serikat cina,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,E
+160,analysis classification sinyal eeg motor imagery convolutional neural network,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+161,analysis effect penggunaan konten media sosial health mental,Dense,0.625,1.0,1.0,1.0,1.0,1.0,1.0,E
+162,quality service kereta commuter line rute duri tangerang masa pandemi covid,Dense,0.8181818181818182,1.0,1.0,1.0,1.0,1.0,1.0,E
+163,design system proteksi petir eksternal ealy streamer emission air terminal eseat gedung rumah sakit umum daerah koja,Dense,0.8823529411764706,1.0,1.0,1.0,1.0,1.0,1.0,E
+164,analysis faktor faktor memengaruhi intensi membayar zakat online comparison generasi generasi indonesia,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+165,analysis proses pengkajian service resep obat pasien jkn prinsip lean thinking swiss cheese model depo farmasi rawat jalan lantai rumah sakit pusat otak nasional prof dr dr mahar mardjono tahun,Dense,0.9310344827586207,1.0,1.0,1.0,1.0,1.0,1.0,E
+166,analysis relationship fasilitas school nilai ujian nasional un school menengah pertama smp tahun provinsi dki jakarta jawa barat,Dense,0.8235294117647058,1.0,1.0,1.0,1.0,1.0,1.0,E
+167,relationship self compassion penyesuaian diri student tahun pertama perkuliahan daring masa pandemi,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+168,effect working capital management performance perusahaan manufaktur terdaftar bursa efek indonesia tahun variabel faktor makroekonomi variabel moderasi,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+169,strategy manipulasi abdul fattah al sisi memperoleh kemenangan selection presiden mesir tahun,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+170,evaluation persepsi gangguan interaksi influence agensi memakai ortosis bermalfungsi,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+171,analysis social commerce influence niat pembelian kosmetika lokal indonesia perspektif teori sor,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+172,effect literasi financial decision pendanaan crowdfunding non donasi indonesia tahun,Dense,0.7,1.0,1.0,1.0,1.0,1.0,1.0,E
+173,analysis application kebijakan pajak pertambahan nilai terutang dipungut industri garmen rangka kemudahan impor ekspor,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+174,perbedaan proporsi kejadian overfat faktor risikonya student gizi universitas indonesia tahun analysis data sekunder,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+175,effect nilai ekosentrisme perilaku pro lingkungan student fakultas ilmu sosial ilmu politik universitas indonesia,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+176,effect pengalaman gamification marketing activities brand loyalty positive word mouth resistance negative information utilitarian value hedonic value satisfaction brand love user tokopedia games,Dense,0.9047619047619048,1.0,1.0,1.0,1.0,1.0,1.0,E
+177,comparison penambahan surfaktan polyethylene glycol konduktivitas termal fluida terdispersi partikel mikro based karbon arang tempurung sawit tempurung kelapa,Dense,0.9375,1.0,1.0,1.0,1.0,1.0,1.0,E
+178,eksplorasi efek powerpoint konsep tetrad media effects kelas language fenomenologi pengajar student mata kuliah language sunda dasar,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+179,pemodelan konseptual system geotermal daerah kn based analysis terintegrasi data magnetotellurik gravitasi ggmplus image satelit,Dense,0.8571428571428571,1.0,1.0,1.0,1.0,1.0,1.0,E
+180,faktor faktor berhubungan status imunisasi dasar lengkap anak umur bulan indonesia tahun analysis data sdki,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,E
+181,relationship self compassion distres psikologis student baru universitas indonesia,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+182,effect faktor makroekonomi risiko kebangkrutan perusahaan non financial terdaftar bursa efek indonesia,Dense,0.9166666666666666,1.0,1.0,1.0,1.0,1.0,1.0,E
+183,application metode data mining regresi random forest memprediksi nilai data well logging hilang tampilan antarmuka user grafis,Dense,0.875,1.0,1.0,1.0,1.0,1.0,1.0,E
+184,development system penilaian esai automatic simple ujian language jepang algorithm winnowing algorithm ascii hashing,Dense,0.6153846153846154,0.0,1.0,0.5,0.6309297535714575,1.0,2.0,E
+185,effect tingkat religiositas tingkat efikasi diri tingkat kebahagiaan student sma depok,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+186,design strategy mendapatkan faktor keberhasilan implementation internet things iot industri manufaktur sektor otomotif metode based dematel danp,Dense,0.8125,1.0,1.0,1.0,1.0,1.0,1.0,E
+187,analysis effect penggunaan ivermectin fumigasi penanggulangan penyebaran malaria papua,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+188,design pembangkit electricity tenaga surya off grid pulau tunda kabupaten serang provinsi banten,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+189,effect budaya organisasi performance pegawai humas direktorat jenderal pemasyarakatan kementerian hukum ham ri,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E
+190,classification disease plant padi ekstraksi fitur haralick gray level co occurrence matrix metode classification support vector machine,Dense,0.8125,1.0,1.0,1.0,1.0,1.0,1.0,E
+191,analisa service transaksi pintu gerbang automatic stasiun tanah abang,Dense,0.7777777777777778,1.0,1.0,1.0,1.0,1.0,1.0,E
+192,pengukuran satisfaction service telemedis orang hiv aids scoping review,Dense,0.8888888888888888,1.0,1.0,1.0,1.0,1.0,1.0,E
+193,peran mediasi self disclosure relationship status relationship subjective well being emerging adults terlibat kencan daring,Dense,0.9285714285714286,1.0,1.0,1.0,1.0,1.0,1.0,E
+194,analysis regulasi ppnbm vehicle ramah lingkungan upaya mengurangi eksternalitas negatif lingkungan,Dense,0.8,1.0,1.0,1.0,1.0,1.0,1.0,E
+195,analysis yuridis penyelesaian kredit macet pt bank sutdi kasus putusan no pdt pt dki,Dense,0.9230769230769231,1.0,1.0,1.0,1.0,1.0,1.0,E
+196,analysis quality udara mikrobiologis parameter bakteri jamur ruang rawat inap rumah sakit kasus gedung rumah sakit umum pusat nasional rsupn dr cipto mangunkusumo,Dense,0.9047619047619048,1.0,1.0,1.0,1.0,1.0,1.0,E
+197,identification bidang gelincir bawah permukaan metode ground penetrating radar dikorelasikan metode system information geografis kecamatan rancakalong kabupaten sumedang,Dense,0.8235294117647058,1.0,1.0,1.0,1.0,1.0,1.0,E
+198,relationship dukungan sosial burnout guru school dasar dki jakarta masa pandemi covid,Dense,0.8333333333333334,1.0,1.0,1.0,1.0,1.0,1.0,E
+199,effectiveness program development desa sentra batik desa jeruk kecamatan pancur kabupaten rembang jawa tengah,Dense,0.8461538461538461,1.0,1.0,1.0,1.0,1.0,1.0,E

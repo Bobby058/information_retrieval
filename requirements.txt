@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+streamlit
+pytest
+# khusus Program 2:
+faiss-cpu
+sentence-transformers
+# opsional, stemmer Indonesia berkamus untuk Program 1:
+# PySastrawi
